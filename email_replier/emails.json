@@ -1,0 +1,30 @@
+[
+  {
+    "id": 101,
+    "customer": "Meena",
+    "email": "meena@gmail.com",
+    "subject": "Wrong Item Received",
+    "message": "Hello, I ordered a blue shirt but received a red shirt. Please help me."
+  },
+  {
+    "id": 102,
+    "customer": "Arun",
+    "email": "arun@gmail.com",
+    "subject": "Order Not Received",
+    "message": "I placed an order five days ago but I have not received my package."
+  },
+  {
+    "id": 103,
+    "customer": "Priya",
+    "email": "priya@gmail.com",
+    "subject": "Delivery Delay",
+    "message": "My order is delayed. I want to know when it will arrive."
+  },
+  {
+    "id": 104,
+    "customer": "Kumar",
+    "email": "kumar@gmail.com",
+    "subject": "Mismatch Order",
+    "message": "I ordered two black shoes but received one white shoe. Please resolve this issue."
+  }
+]

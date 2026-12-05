@@ -1,0 +1,26 @@
+[
+  {
+    "id": 101,
+    "customer": "Meena",
+    "issue": "Wrong Product",
+    "reply": "Dear Meena,\n\nThank you for reaching out to us. I am sorry to hear that you received a red shirt instead of the blue shirt you ordered.\n\nTo help us resolve this issue for you, could you please provide your order number and any photos of the item you received?\n\nBest regards,\nCustomer Support Team"
+  },
+  {
+    "id": 102,
+    "customer": "Arun",
+    "issue": "Order Not Received",
+    "reply": "Dear Arun,\n\nThank you for reaching out to us. I am sorry to hear that you have not received your package yet.\n\nCould you please provide your order number and any other relevant details so we can look into this for you?\n\nBest regards,\nCustomer Support Team"
+  },
+  {
+    "id": 103,
+    "customer": "Priya",
+    "issue": "Delivery Delay",
+    "reply": "Dear Priya,\n\nThank you for reaching out to us. We sincerely apologize for the delay in receiving your order.\n\nCould you please provide us with your order number so we can look into this for you?\n\nBest regards,\nCustomer Support Team"
+  },
+  {
+    "id": 104,
+    "customer": "Kumar",
+    "issue": "Mismatch Order",
+    "reply": "Dear Kumar,\n\nThank you for reaching out to us, and please accept our apologies for the mistake with your order. We understand that you ordered two black shoes but received one white shoe instead.\n\nTo help us resolve this for you as quickly as possible, could you please provide your order number and any photos of the item you received?\n\nThank you for your patience and cooperation.\n\nBest regards,\nCustomer Support Team"
+  }
+]
