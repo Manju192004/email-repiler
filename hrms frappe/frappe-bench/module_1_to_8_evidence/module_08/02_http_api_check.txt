@@ -1,0 +1,2 @@
+GET Job Applicant -> 200
+POST Job Offer -> 404

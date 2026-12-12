@@ -1,0 +1,5 @@
+ACCEPTED_OFFER_ID: HR-OFF-2026-00001 | Company: Lab09 Test Corp
+CREATED_EMPLOYEE: None
+CREATED_ONBOARDING: None
+name	status	job_applicant
+HR-OFF-2026-00001	Accepted	lab10.applicant@example.com-1

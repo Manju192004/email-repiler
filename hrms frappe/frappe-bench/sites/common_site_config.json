@@ -1,0 +1,5 @@
+{
+ "default_site": "site1.local",
+ "redis_cache": "redis://127.0.0.1:13311",
+ "redis_queue": "redis://127.0.0.1:11311"
+}

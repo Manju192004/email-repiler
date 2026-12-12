@@ -1,0 +1,4 @@
+Job Opening Name: HR-OPN-2026-0001
+Publish: 1
+Status: Open
+Route: jobs/lab09_test_corp/lab-09-python-full-stack-engineer

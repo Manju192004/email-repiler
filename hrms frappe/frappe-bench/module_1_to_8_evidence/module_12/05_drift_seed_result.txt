@@ -1,0 +1,2 @@
+interview	job_applicant	interview_status	interview_avg_rating	applicant_status	feedback_count	mean_fb_rating	rating_drift
+HR-INT-2026-0001	lab10.applicant@example.com-1	Pending	0.00	Accepted	0	NULL	0.0000

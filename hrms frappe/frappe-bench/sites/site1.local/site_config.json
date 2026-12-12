@@ -1,0 +1,15 @@
+{
+ "db_host": "localhost",
+ "db_name": "_a43cf1060d05eadc",
+ "db_password": "DKacf9mPidlJD6MA",
+ "db_socket": "/run/mysqld/mysqld.sock",
+ "db_type": "mariadb",
+ "db_user": "_a43cf1060d05eadc",
+ "encryption_key": "vS9bGD3hyd2QdaNdo6S_8JBJRHhi7aueO9x5jKh5it4=",
+ "flow_server_secret": "4241cc9f155280dd3d7e9cd047ef74a353dffa8eb4273c0a",
+ "installed_apps": [
+  "frappe",
+  "erpnext"
+ ],
+ "mariadb_root_login": "frappe_admin"
+}

@@ -1,0 +1,102 @@
+=== 1. SHOW CONFIG ===
++--------------------+--------------------------------------------------+
+| Config             | Value                                            |
++--------------------+--------------------------------------------------+
+| redis_cache        | redis://127.0.0.1:13311                          |
+| redis_queue        | redis://127.0.0.1:11311                          |
+| db_host            | localhost                                        |
+| db_name            | _a43cf1060d05eadc                                |
+| db_password        | DKacf9mPidlJD6MA                                 |
+| db_socket          | /run/mysqld/mysqld.sock                          |
+| db_type            | mariadb                                          |
+| db_user            | _a43cf1060d05eadc                                |
+| flow_server_secret | 4241cc9f155280dd3d7e9cd047ef74a353dffa8eb4273c0a |
+| installed_apps     | ["frappe", "erpnext"]                            |
+| mariadb_root_login | frappe_admin                                     |
+| db_port            | 3306                                             |
++--------------------+--------------------------------------------------+
+=== 2. PROCESSES & LOGS ===
+codespa+     699  0.1  1.7 1779340 141036 ?      Sl   09:10   0:09 /vscode/bin/linux-x64/c1c08d4bc39acf595a956a93846b9cd257d466af/node /vscode/bin/linux-x64/c1c08d4bc39acf595a956a93846b9cd257d466af/out/server-main.js --log trace --force-disable-user-env --server-data-dir /home/codespace/.vscode-remote --accept-server-license-terms --host 127.0.0.1 --port 0 --connection-token-file /home/codespace/.vscode-remote/data/Machine/.connection-token-c1c08d4bc39acf595a956a93846b9cd257d466af --extensions-download-dir /home/codespace/.vscode-remote/extensionsCache --start-server  --enable-remote-auto-shutdown --skip-requirements-check
+codespa+     724  1.7  4.9 18795872 401196 ?     Sl   09:10   1:29 /vscode/bin/linux-x64/c1c08d4bc39acf595a956a93846b9cd257d466af/node --dns-result-order=ipv4first /vscode/bin/linux-x64/c1c08d4bc39acf595a956a93846b9cd257d466af/out/bootstrap-fork --type=extensionHost --transformURIs --useHostProxy=false
+codespa+     749  0.0  1.3 1664556 111396 ?      Sl   09:10   0:03 /vscode/bin/linux-x64/c1c08d4bc39acf595a956a93846b9cd257d466af/node /vscode/bin/linux-x64/c1c08d4bc39acf595a956a93846b9cd257d466af/out/bootstrap-fork --type=fileWatcher
+codespa+     816  0.1  2.0 18573476 166132 ?     Sl   09:10   0:06 /vscode/bin/linux-x64/c1c08d4bc39acf595a956a93846b9cd257d466af/node /vscode/bin/linux-x64/c1c08d4bc39acf595a956a93846b9cd257d466af/out/bootstrap-fork --type=agentHost --logsPath /home/codespace/.vscode-remote/data/logs/20261211T091048 --user-data-dir /home/codespace/.vscode-remote/data --telemetry-level all
+codespa+    1047  0.0  1.7 1365120 141056 ?      Sl   09:10   0:02 /vscode/bin/linux-x64/c1c08d4bc39acf595a956a93846b9cd257d466af/node_modules/@microsoft/copilot-sdk-linux-x64/prebuilds/linux-x64/copilot-runtime --headless --no-auto-update --log-level info --stdio --no-auto-login
+codespa+    1193  0.1  1.0 1479016 82400 ?       Sl   09:11   0:06 /vscode/bin/linux-x64/c1c08d4bc39acf595a956a93846b9cd257d466af/node /vscode/bin/linux-x64/c1c08d4bc39acf595a956a93846b9cd257d466af/out/bootstrap-fork --type=ptyHost --logsPath /home/codespace/.vscode-remote/data/logs/20261211T091048
+codespa+   10602  0.0  0.2 106348 23012 pts/0    Sl+  09:32   0:00 /usr/bin/python3 /usr/bin/asciinema rec
+codespa+   10603  0.0  0.1  32584 15748 pts/0    S+   09:32   0:00 /usr/bin/python3 /usr/bin/asciinema rec
+codespa+   10604  0.0  0.2  32736 16528 pts/0    S+   09:32   0:00 /usr/bin/python3 /usr/bin/asciinema rec
+codespa+   16374  0.0  0.9 1503932 76000 ?       Sl   09:43   0:00 /vscode/bin/linux-x64/c1c08d4bc39acf595a956a93846b9cd257d466af/node /vscode/bin/linux-x64/c1c08d4bc39acf595a956a93846b9cd257d466af/extensions/markdown-language-features/dist/serverWorkerMain --node-ipc --clientProcessId=724
+root       22492  0.0  0.0   2804  2016 ?        S    09:56   0:00 /bin/sh /usr/bin/mariadbd-safe
+mysql      22615  0.2  3.9 8591365560 323144 ?   Sl   09:56   0:05 /usr/sbin/mariadbd --basedir=/usr --datadir=/var/lib/mysql --plugin-dir=/usr/lib/mysql/plugin --user=mysql --skip-log-error --pid-file=/run/mysqld/mysqld.pid --socket=/run/mysqld/mysqld.sock
+codespa+   38833  0.1  0.0  67916  7276 ?        Ssl  10:31   0:00 redis-server *:11311
+codespa+   39922  0.0  0.0   2808  1784 ?        S    10:33   0:00 /bin/sh -c "/vscode/bin/linux-x64/c1c08d4bc39acf595a956a93846b9cd257d466af/out/vs/base/node/cpuUsage.sh" 1543 10602 10603 10604 10605 10606
+codespa+   39923  0.0  0.0   7880  3576 ?        S    10:33   0:00 /bin/bash /vscode/bin/linux-x64/c1c08d4bc39acf595a956a93846b9cd257d466af/out/vs/base/node/cpuUsage.sh 1543 10602 10603 10604 10605 10606
+total 936
+drwxrwxrwx+ 2 codespace codespace  4096 Dec 11 10:26 .
+drwxrwxrwx+ 7 codespace codespace  4096 Dec 11 10:27 ..
+-rw-rw-rw-  1 codespace codespace 10368 Dec 11 10:33 bench.log
+-rw-rw-rw-  1 codespace codespace  7588 Dec 11 06:25 database.log
+-rw-rw-rw-  1 codespace codespace 99731 Dec 11 06:25 database.log.1
+-rw-rw-rw-  1 codespace codespace 99184 Dec 11 06:24 database.log.2
+-rw-rw-rw-  1 codespace codespace 99724 Dec 11 06:24 database.log.3
+-rw-rw-rw-  1 codespace codespace 99477 Dec 11 06:24 database.log.4
+-rw-rw-rw-  1 codespace codespace 98503 Dec 11 06:24 database.log.5
+-rw-rw-rw-  1 codespace codespace 99280 Dec 11 06:23 database.log.6
+-rw-rw-rw-  1 codespace codespace 99998 Dec 11 06:23 database.log.7
+-rw-rw-rw-  1 codespace codespace 99750 Dec 11 06:19 database.log.8
+-rw-rw-rw-  1 codespace codespace 99491 Dec 11 06:19 database.log.9
+-rw-rw-rw-  1 codespace codespace  1087 Dec 11 10:33 ipython.log
+-rw-rw-rw-  1 codespace codespace     0 Dec 11 06:26 worker.error.log
+-rw-rw-rw-  1 codespace codespace  1986 Dec 11 07:01 worker.log
+=== 3. MARIADB tabJob% TABLES ===
+Tables_in__a43cf1060d05eadc (tabJob%)
+tabJob Applicant
+tabJob Applicant Source
+tabJob Card
+tabJob Card Item
+tabJob Card Operation
+tabJob Card Scheduled Time
+tabJob Card Secondary Item
+tabJob Card Time Log
+tabJob Offer
+tabJob Offer Component
+tabJob Offer Term
+tabJob Offer Term Template
+tabJob Opening
+tabJob Opening Template
+tabJob Requisition
+=== 4. REQUEST PLANE API CHECK ===
+web server not running on :8000
+
+=== 5. JOB PLANE ENQUEUE CHECK ===
+Apps in this namespace:
+frappe, erpnext
+
+In [1]: Out[1]: Job('site1.local||cf2b1b95-1ae5-490c-96fc-3e5b42cbee99', enqueued_at=datetime.datetime(2026, 12, 11, 10, 33, 48, 907071, tzinfo=datetime.timezone.utc))
+
+In [2]: Enqueued successfully
+
+In [3]: Do you really want to exit ([y]/n)? 
+
+=== 4b. REQUEST PLANE API CHECK (WITH WEB UP) ===
+
+=== 4b. REQUEST PLANE API CHECK (WITH WEB UP) ===
+
+=== 4c. REQUEST PLANE API CHECK (LIVE :8000) ===
+
+=== 4d. REQUEST PLANE API CHECK (LIVE :8000) ===
+HTTP/1.1 403 FORBIDDEN
+Server: Werkzeug/3.1.9 Python/3.14.2
+Date: Fri, 11 Dec 2026 10:40:07 GMT
+Content-Type: application/json
+Content-Length: 446
+Cache-Control: no-store,no-cache,must-revalidate,max-age=0
+WWW-Authenticate: Bearer resource_metadata="http://site1.local/.well-known/oauth-protected-resource"
+Set-Cookie: sid=Guest; Expires=Fri, 18 Dec 2026 12:40:07 GMT; Max-Age=612000; HttpOnly; Path=/; SameSite=Lax
+Set-Cookie: system_user=no; Path=/; SameSite=Lax
+Set-Cookie: full_name=Guest; Path=/; SameSite=Lax
+Set-Cookie: user_id=Guest; Path=/; SameSite=Lax
+Set-Cookie: user_lang=en; Path=/; SameSite=Lax
+Connection: close
+
+{"exc_type":"PermissionError","_server_messages":"[\"{\\\"message\\\":\\\"<p>You are not permitted to access this resource. Login to access</p><div>Function <strong>frappe.auth.get_logged_user</strong> is not whitelisted.</div>\\\",\\\"as_table\\\":false,\\\"title\\\":\\\"Method Not Allowed\\\",\\\"indicator\\\":\\\"red\\\",\\\"raise_exception\\\":1,\\\"__frappe_exc_id\\\":\\\"d0d6e9cb2f61cc62ec5a2b95660df8a9069743ff007e38c7c6408764\\\"}\"]"}

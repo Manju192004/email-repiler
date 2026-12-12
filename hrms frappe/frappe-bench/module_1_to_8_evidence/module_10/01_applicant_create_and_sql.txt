@@ -1,0 +1,4 @@
+Created Job Applicant: lab10.applicant@example.com | Email: lab10.applicant@example.com | Status: Open
+name	applicant_name	status	source
+lab10.applicant@example.com	Lab10 Applicant	Open	NULL
+lab06.test@example.com	Lab06 Test Applicant	Replied	NULL

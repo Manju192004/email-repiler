@@ -1,0 +1,1599 @@
+2026-12-11 12:21:12,617 ERROR render-template Context Error
+Traceback (most recent call last):
+  File "hrms frappe/frappe-v17-src/frappe/utils/jinja.py", line 154, in render_template
+    return compiled_template.render(context)
+           ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "hrms frappe/frappe-bench/env/lib/python3.14/site-packages/jinja2/environment.py", line 1295, in render
+    self.environment.handle_exception()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "hrms frappe/frappe-bench/env/lib/python3.14/site-packages/jinja2/environment.py", line 942, in handle_exception
+    raise rewrite_traceback_stack(source=source)
+  File "hrms frappe/frappe-v17-src/frappe/www/404.html", line 1, in top-level template code
+    {% extends "templates/web.html" %}
+    ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "hrms frappe/frappe-v17-src/frappe/templates/web.html", line 1, in top-level template code
+    {% extends base_template_path %}
+    ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "hrms frappe/frappe-v17-src/frappe/templates/base.html", line 23, in top-level template code
+    {%- block head -%}
+  File "hrms frappe/frappe-v17-src/frappe/templates/base.html", line 24, in block 'head'
+    {% include "templates/includes/head.html" %}
+    ^^^^^^^^^^^^^^^^^^^^^^^
+  File "hrms frappe/frappe-v17-src/frappe/templates/includes/head.html", line 9, in top-level template code
+    {{ include_style('website.bundle.css') }}
+    ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "hrms frappe/frappe-bench/env/lib/python3.14/site-packages/jinja2/sandbox.py", line 401, in call
+    return __context.call(__obj, *args, **kwargs)
+           ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+  File "hrms frappe/frappe-v17-src/frappe/utils/jinja_globals.py", line 137, in include_style
+    path = bundled_asset(path)
+  File "hrms frappe/frappe-v17-src/frappe/utils/jinja_globals.py", line 155, in bundled_asset
+    path = bundled_assets.get(path) or path
+           ^^^^^^^^^^^^^^^^^^
+AttributeError: 'NoneType' object has no attribute 'get'
+
+2026-12-11 12:21:12,626 ERROR render-template Context Error
+Traceback (most recent call last):
+  File "hrms frappe/frappe-v17-src/frappe/website/serve.py", line 21, in get_response
+    return renderer_instance.render()
+           ~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "hrms frappe/frappe-v17-src/frappe/website/page_renderers/not_found_page.py", line 26, in render
+    return super().render()
+           ~~~~~~~~~~~~~~^^
+  File "hrms frappe/frappe-v17-src/frappe/website/page_renderers/template_page.py", line 82, in render
+    html = self.get_html()
+  File "hrms frappe/frappe-v17-src/frappe/website/utils.py", line 592, in cache_html_decorator
+    html = func(*args, **kwargs)
+  File "hrms frappe/frappe-v17-src/frappe/website/page_renderers/template_page.py", line 99, in get_html
+    html = self.render_template()
+  File "hrms frappe/frappe-v17-src/frappe/website/page_renderers/template_page.py", line 237, in render_template
+    html = frappe.render_template(
+    	self.source if src_modified else self.context.template, self.context, safe_render=safe_render
+    )
+  File "hrms frappe/frappe-v17-src/frappe/utils/jinja.py", line 156, in render_template
+    _throw_render_error(_("Context Error"), exc=e)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "hrms frappe/frappe-v17-src/frappe/utils/jinja.py", line 179, in _throw_render_error
+    frappe.throw(msg, title=title, exc=exc)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "hrms frappe/frappe-v17-src/frappe/utils/messages.py", line 160, in throw
+    msgprint(
+    ~~~~~~~~^
+    	msg,
+     ^^^^
+    ...<7 lines>...
+    	allow_dangerous_html=allow_dangerous_html,
+     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "hrms frappe/frappe-v17-src/frappe/utils/messages.py", line 119, in msgprint
+    _raise_exception()
+    ~~~~~~~~~~~~~~~~^^
+  File "hrms frappe/frappe-v17-src/frappe/utils/messages.py", line 59, in _raise_exception
+    raise exc
+  File "hrms frappe/frappe-v17-src/frappe/utils/jinja.py", line 154, in render_template
+    return compiled_template.render(context)
+           ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "hrms frappe/frappe-bench/env/lib/python3.14/site-packages/jinja2/environment.py", line 1295, in render
+    self.environment.handle_exception()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "hrms frappe/frappe-bench/env/lib/python3.14/site-packages/jinja2/environment.py", line 942, in handle_exception
+    raise rewrite_traceback_stack(source=source)
+  File "hrms frappe/frappe-v17-src/frappe/www/404.html", line 1, in top-level template code
+    {% extends "templates/web.html" %}
+    ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "hrms frappe/frappe-v17-src/frappe/templates/web.html", line 1, in top-level template code
+    {% extends base_template_path %}
+    ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "hrms frappe/frappe-v17-src/frappe/templates/base.html", line 23, in top-level template code
+    {%- block head -%}
+  File "hrms frappe/frappe-v17-src/frappe/templates/base.html", line 24, in block 'head'
+    {% include "templates/includes/head.html" %}
+    ^^^^^^^^^^^^^^^^^^^^^^^
+  File "hrms frappe/frappe-v17-src/frappe/templates/includes/head.html", line 9, in top-level template code
+    {{ include_style('website.bundle.css') }}
+    ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "hrms frappe/frappe-bench/env/lib/python3.14/site-packages/jinja2/sandbox.py", line 401, in call
+    return __context.call(__obj, *args, **kwargs)
+           ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+  File "hrms frappe/frappe-v17-src/frappe/utils/jinja_globals.py", line 137, in include_style
+    path = bundled_asset(path)
+  File "hrms frappe/frappe-v17-src/frappe/utils/jinja_globals.py", line 155, in bundled_asset
+    path = bundled_assets.get(path) or path
+           ^^^^^^^^^^^^^^^^^^
+AttributeError: There was an error while rendering this template.
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "hrms frappe/frappe-v17-src/frappe/utils/jinja.py", line 154, in render_template
+    return compiled_template.render(context)
+           ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "hrms frappe/frappe-bench/env/lib/python3.14/site-packages/jinja2/environment.py", line 1295, in render
+    self.environment.handle_exception()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "hrms frappe/frappe-bench/env/lib/python3.14/site-packages/jinja2/environment.py", line 942, in handle_exception
+    raise rewrite_traceback_stack(source=source)
+  File "hrms frappe/frappe-v17-src/frappe/www/error.html", line 1, in top-level template code
+    {% extends "templates/web.html" %}
+    ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "hrms frappe/frappe-v17-src/frappe/templates/web.html", line 1, in top-level template code
+    {% extends base_template_path %}
+    ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "hrms frappe/frappe-v17-src/frappe/templates/base.html", line 23, in top-level template code
+    {%- block head -%}
+  File "hrms frappe/frappe-v17-src/frappe/templates/base.html", line 24, in block 'head'
+    {% include "templates/includes/head.html" %}
+    ^^^^^^^^^^^^^^^^^^^^^^^
+  File "hrms frappe/frappe-v17-src/frappe/templates/includes/head.html", line 9, in top-level template code
+    {{ include_style('website.bundle.css') }}
+    ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "hrms frappe/frappe-bench/env/lib/python3.14/site-packages/jinja2/sandbox.py", line 401, in call
+    return __context.call(__obj, *args, **kwargs)
+           ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+  File "hrms frappe/frappe-v17-src/frappe/utils/jinja_globals.py", line 137, in include_style
+    path = bundled_asset(path)
+  File "hrms frappe/frappe-v17-src/frappe/utils/jinja_globals.py", line 155, in bundled_asset
+    path = bundled_assets.get(path) or path
+           ^^^^^^^^^^^^^^^^^^
+AttributeError: 'NoneType' object has no attribute 'get'
+
+2026-12-11 12:21:12,645 ERROR render-template Context Error
+Traceback (most recent call last):
+  File "hrms frappe/frappe-v17-src/frappe/website/serve.py", line 21, in get_response
+    return renderer_instance.render()
+           ~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "hrms frappe/frappe-v17-src/frappe/website/page_renderers/not_found_page.py", line 26, in render
+    return super().render()
+           ~~~~~~~~~~~~~~^^
+  File "hrms frappe/frappe-v17-src/frappe/website/page_renderers/template_page.py", line 82, in render
+    html = self.get_html()
+  File "hrms frappe/frappe-v17-src/frappe/website/utils.py", line 592, in cache_html_decorator
+    html = func(*args, **kwargs)
+  File "hrms frappe/frappe-v17-src/frappe/website/page_renderers/template_page.py", line 99, in get_html
+    html = self.render_template()
+  File "hrms frappe/frappe-v17-src/frappe/website/page_renderers/template_page.py", line 237, in render_template
+    html = frappe.render_template(
+    	self.source if src_modified else self.context.template, self.context, safe_render=safe_render
+    )
+  File "hrms frappe/frappe-v17-src/frappe/utils/jinja.py", line 156, in render_template
+    _throw_render_error(_("Context Error"), exc=e)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "hrms frappe/frappe-v17-src/frappe/utils/jinja.py", line 179, in _throw_render_error
+    frappe.throw(msg, title=title, exc=exc)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "hrms frappe/frappe-v17-src/frappe/utils/messages.py", line 160, in throw
+    msgprint(
+    ~~~~~~~~^
+    	msg,
+     ^^^^
+    ...<7 lines>...
+    	allow_dangerous_html=allow_dangerous_html,
+     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "hrms frappe/frappe-v17-src/frappe/utils/messages.py", line 119, in msgprint
+    _raise_exception()
+    ~~~~~~~~~~~~~~~~^^
+  File "hrms frappe/frappe-v17-src/frappe/utils/messages.py", line 59, in _raise_exception
+    raise exc
+  File "hrms frappe/frappe-v17-src/frappe/utils/jinja.py", line 154, in render_template
+    return compiled_template.render(context)
+           ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "hrms frappe/frappe-bench/env/lib/python3.14/site-packages/jinja2/environment.py", line 1295, in render
+    self.environment.handle_exception()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "hrms frappe/frappe-bench/env/lib/python3.14/site-packages/jinja2/environment.py", line 942, in handle_exception
+    raise rewrite_traceback_stack(source=source)
+  File "hrms frappe/frappe-v17-src/frappe/www/404.html", line 1, in top-level template code
+    {% extends "templates/web.html" %}
+    ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "hrms frappe/frappe-v17-src/frappe/templates/web.html", line 1, in top-level template code
+    {% extends base_template_path %}
+    ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "hrms frappe/frappe-v17-src/frappe/templates/base.html", line 23, in top-level template code
+    {%- block head -%}
+  File "hrms frappe/frappe-v17-src/frappe/templates/base.html", line 24, in block 'head'
+    {% include "templates/includes/head.html" %}
+    ^^^^^^^^^^^^^^^^^^^^^^^
+  File "hrms frappe/frappe-v17-src/frappe/templates/includes/head.html", line 9, in top-level template code
+    {{ include_style('website.bundle.css') }}
+    ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "hrms frappe/frappe-bench/env/lib/python3.14/site-packages/jinja2/sandbox.py", line 401, in call
+    return __context.call(__obj, *args, **kwargs)
+           ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+  File "hrms frappe/frappe-v17-src/frappe/utils/jinja_globals.py", line 137, in include_style
+    path = bundled_asset(path)
+  File "hrms frappe/frappe-v17-src/frappe/utils/jinja_globals.py", line 155, in bundled_asset
+    path = bundled_assets.get(path) or path
+           ^^^^^^^^^^^^^^^^^^
+AttributeError: There was an error while rendering this template.
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "hrms frappe/frappe-v17-src/frappe/app.py", line 151, in application
+    response = get_response()
+  File "hrms frappe/frappe-v17-src/frappe/website/serve.py", line 24, in get_response
+    return handle_exception(e, endpoint, path, http_status_code)
+  File "hrms frappe/frappe-v17-src/frappe/permissions.py", line 1091, in wrapper
+    return fn(e, *args, **kwargs)
+  File "hrms frappe/frappe-v17-src/frappe/website/serve.py", line 45, in handle_exception
+    return ErrorPage(exception=e).render()
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "hrms frappe/frappe-v17-src/frappe/website/page_renderers/template_page.py", line 82, in render
+    html = self.get_html()
+  File "hrms frappe/frappe-v17-src/frappe/website/utils.py", line 592, in cache_html_decorator
+    html = func(*args, **kwargs)
+  File "hrms frappe/frappe-v17-src/frappe/website/page_renderers/template_page.py", line 99, in get_html
+    html = self.render_template()
+  File "hrms frappe/frappe-v17-src/frappe/website/page_renderers/template_page.py", line 237, in render_template
+    html = frappe.render_template(
+    	self.source if src_modified else self.context.template, self.context, safe_render=safe_render
+    )
+  File "hrms frappe/frappe-v17-src/frappe/utils/jinja.py", line 156, in render_template
+    _throw_render_error(_("Context Error"), exc=e)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "hrms frappe/frappe-v17-src/frappe/utils/jinja.py", line 179, in _throw_render_error
+    frappe.throw(msg, title=title, exc=exc)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "hrms frappe/frappe-v17-src/frappe/utils/messages.py", line 160, in throw
+    msgprint(
+    ~~~~~~~~^
+    	msg,
+     ^^^^
+    ...<7 lines>...
+    	allow_dangerous_html=allow_dangerous_html,
+     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "hrms frappe/frappe-v17-src/frappe/utils/messages.py", line 119, in msgprint
+    _raise_exception()
+    ~~~~~~~~~~~~~~~~^^
+  File "hrms frappe/frappe-v17-src/frappe/utils/messages.py", line 59, in _raise_exception
+    raise exc
+  File "hrms frappe/frappe-v17-src/frappe/utils/jinja.py", line 154, in render_template
+    return compiled_template.render(context)
+           ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "hrms frappe/frappe-bench/env/lib/python3.14/site-packages/jinja2/environment.py", line 1295, in render
+    self.environment.handle_exception()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "hrms frappe/frappe-bench/env/lib/python3.14/site-packages/jinja2/environment.py", line 942, in handle_exception
+    raise rewrite_traceback_stack(source=source)
+  File "hrms frappe/frappe-v17-src/frappe/www/error.html", line 1, in top-level template code
+    {% extends "templates/web.html" %}
+    ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "hrms frappe/frappe-v17-src/frappe/templates/web.html", line 1, in top-level template code
+    {% extends base_template_path %}
+    ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "hrms frappe/frappe-v17-src/frappe/templates/base.html", line 23, in top-level template code
+    {%- block head -%}
+  File "hrms frappe/frappe-v17-src/frappe/templates/base.html", line 24, in block 'head'
+    {% include "templates/includes/head.html" %}
+    ^^^^^^^^^^^^^^^^^^^^^^^
+  File "hrms frappe/frappe-v17-src/frappe/templates/includes/head.html", line 9, in top-level template code
+    {{ include_style('website.bundle.css') }}
+    ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "hrms frappe/frappe-bench/env/lib/python3.14/site-packages/jinja2/sandbox.py", line 401, in call
+    return __context.call(__obj, *args, **kwargs)
+           ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+  File "hrms frappe/frappe-v17-src/frappe/utils/jinja_globals.py", line 137, in include_style
+    path = bundled_asset(path)
+  File "hrms frappe/frappe-v17-src/frappe/utils/jinja_globals.py", line 155, in bundled_asset
+    path = bundled_assets.get(path) or path
+           ^^^^^^^^^^^^^^^^^^
+AttributeError: There was an error while rendering this template.
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "hrms frappe/frappe-v17-src/frappe/utils/jinja.py", line 154, in render_template
+    return compiled_template.render(context)
+           ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "hrms frappe/frappe-bench/env/lib/python3.14/site-packages/jinja2/environment.py", line 1295, in render
+    self.environment.handle_exception()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "hrms frappe/frappe-bench/env/lib/python3.14/site-packages/jinja2/environment.py", line 942, in handle_exception
+    raise rewrite_traceback_stack(source=source)
+  File "hrms frappe/frappe-v17-src/frappe/www/error.html", line 1, in top-level template code
+    {% extends "templates/web.html" %}
+    ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "hrms frappe/frappe-v17-src/frappe/templates/web.html", line 1, in top-level template code
+    {% extends base_template_path %}
+    ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "hrms frappe/frappe-v17-src/frappe/templates/base.html", line 23, in top-level template code
+    {%- block head -%}
+  File "hrms frappe/frappe-v17-src/frappe/templates/base.html", line 24, in block 'head'
+    {% include "templates/includes/head.html" %}
+    ^^^^^^^^^^^^^^^^^^^^^^^
+  File "hrms frappe/frappe-v17-src/frappe/templates/includes/head.html", line 9, in top-level template code
+    {{ include_style('website.bundle.css') }}
+    ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "hrms frappe/frappe-bench/env/lib/python3.14/site-packages/jinja2/sandbox.py", line 401, in call
+    return __context.call(__obj, *args, **kwargs)
+           ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+  File "hrms frappe/frappe-v17-src/frappe/utils/jinja_globals.py", line 137, in include_style
+    path = bundled_asset(path)
+  File "hrms frappe/frappe-v17-src/frappe/utils/jinja_globals.py", line 155, in bundled_asset
+    path = bundled_assets.get(path) or path
+           ^^^^^^^^^^^^^^^^^^
+AttributeError: 'NoneType' object has no attribute 'get'
+
+2026-12-11 12:21:14,191 ERROR render-template Context Error
+Traceback (most recent call last):
+  File "hrms frappe/frappe-v17-src/frappe/utils/jinja.py", line 154, in render_template
+    return compiled_template.render(context)
+           ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "hrms frappe/frappe-bench/env/lib/python3.14/site-packages/jinja2/environment.py", line 1295, in render
+    self.environment.handle_exception()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "hrms frappe/frappe-bench/env/lib/python3.14/site-packages/jinja2/environment.py", line 942, in handle_exception
+    raise rewrite_traceback_stack(source=source)
+  File "hrms frappe/frappe-v17-src/frappe/www/404.html", line 1, in top-level template code
+    {% extends "templates/web.html" %}
+    ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "hrms frappe/frappe-v17-src/frappe/templates/web.html", line 1, in top-level template code
+    {% extends base_template_path %}
+    ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "hrms frappe/frappe-v17-src/frappe/templates/base.html", line 23, in top-level template code
+    {%- block head -%}
+  File "hrms frappe/frappe-v17-src/frappe/templates/base.html", line 24, in block 'head'
+    {% include "templates/includes/head.html" %}
+    ^^^^^^^^^^^^^^^^^^^^^^^
+  File "hrms frappe/frappe-v17-src/frappe/templates/includes/head.html", line 9, in top-level template code
+    {{ include_style('website.bundle.css') }}
+    ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "hrms frappe/frappe-bench/env/lib/python3.14/site-packages/jinja2/sandbox.py", line 401, in call
+    return __context.call(__obj, *args, **kwargs)
+           ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+  File "hrms frappe/frappe-v17-src/frappe/utils/jinja_globals.py", line 137, in include_style
+    path = bundled_asset(path)
+  File "hrms frappe/frappe-v17-src/frappe/utils/jinja_globals.py", line 155, in bundled_asset
+    path = bundled_assets.get(path) or path
+           ^^^^^^^^^^^^^^^^^^
+AttributeError: 'NoneType' object has no attribute 'get'
+
+2026-12-11 12:21:14,200 ERROR render-template Context Error
+Traceback (most recent call last):
+  File "hrms frappe/frappe-v17-src/frappe/website/serve.py", line 21, in get_response
+    return renderer_instance.render()
+           ~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "hrms frappe/frappe-v17-src/frappe/website/page_renderers/not_found_page.py", line 26, in render
+    return super().render()
+           ~~~~~~~~~~~~~~^^
+  File "hrms frappe/frappe-v17-src/frappe/website/page_renderers/template_page.py", line 82, in render
+    html = self.get_html()
+  File "hrms frappe/frappe-v17-src/frappe/website/utils.py", line 592, in cache_html_decorator
+    html = func(*args, **kwargs)
+  File "hrms frappe/frappe-v17-src/frappe/website/page_renderers/template_page.py", line 99, in get_html
+    html = self.render_template()
+  File "hrms frappe/frappe-v17-src/frappe/website/page_renderers/template_page.py", line 237, in render_template
+    html = frappe.render_template(
+    	self.source if src_modified else self.context.template, self.context, safe_render=safe_render
+    )
+  File "hrms frappe/frappe-v17-src/frappe/utils/jinja.py", line 156, in render_template
+    _throw_render_error(_("Context Error"), exc=e)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "hrms frappe/frappe-v17-src/frappe/utils/jinja.py", line 179, in _throw_render_error
+    frappe.throw(msg, title=title, exc=exc)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "hrms frappe/frappe-v17-src/frappe/utils/messages.py", line 160, in throw
+    msgprint(
+    ~~~~~~~~^
+    	msg,
+     ^^^^
+    ...<7 lines>...
+    	allow_dangerous_html=allow_dangerous_html,
+     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "hrms frappe/frappe-v17-src/frappe/utils/messages.py", line 119, in msgprint
+    _raise_exception()
+    ~~~~~~~~~~~~~~~~^^
+  File "hrms frappe/frappe-v17-src/frappe/utils/messages.py", line 59, in _raise_exception
+    raise exc
+  File "hrms frappe/frappe-v17-src/frappe/utils/jinja.py", line 154, in render_template
+    return compiled_template.render(context)
+           ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "hrms frappe/frappe-bench/env/lib/python3.14/site-packages/jinja2/environment.py", line 1295, in render
+    self.environment.handle_exception()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "hrms frappe/frappe-bench/env/lib/python3.14/site-packages/jinja2/environment.py", line 942, in handle_exception
+    raise rewrite_traceback_stack(source=source)
+  File "hrms frappe/frappe-v17-src/frappe/www/404.html", line 1, in top-level template code
+    {% extends "templates/web.html" %}
+    ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "hrms frappe/frappe-v17-src/frappe/templates/web.html", line 1, in top-level template code
+    {% extends base_template_path %}
+    ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "hrms frappe/frappe-v17-src/frappe/templates/base.html", line 23, in top-level template code
+    {%- block head -%}
+  File "hrms frappe/frappe-v17-src/frappe/templates/base.html", line 24, in block 'head'
+    {% include "templates/includes/head.html" %}
+    ^^^^^^^^^^^^^^^^^^^^^^^
+  File "hrms frappe/frappe-v17-src/frappe/templates/includes/head.html", line 9, in top-level template code
+    {{ include_style('website.bundle.css') }}
+    ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "hrms frappe/frappe-bench/env/lib/python3.14/site-packages/jinja2/sandbox.py", line 401, in call
+    return __context.call(__obj, *args, **kwargs)
+           ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+  File "hrms frappe/frappe-v17-src/frappe/utils/jinja_globals.py", line 137, in include_style
+    path = bundled_asset(path)
+  File "hrms frappe/frappe-v17-src/frappe/utils/jinja_globals.py", line 155, in bundled_asset
+    path = bundled_assets.get(path) or path
+           ^^^^^^^^^^^^^^^^^^
+AttributeError: There was an error while rendering this template.
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "hrms frappe/frappe-v17-src/frappe/utils/jinja.py", line 154, in render_template
+    return compiled_template.render(context)
+           ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "hrms frappe/frappe-bench/env/lib/python3.14/site-packages/jinja2/environment.py", line 1295, in render
+    self.environment.handle_exception()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "hrms frappe/frappe-bench/env/lib/python3.14/site-packages/jinja2/environment.py", line 942, in handle_exception
+    raise rewrite_traceback_stack(source=source)
+  File "hrms frappe/frappe-v17-src/frappe/www/error.html", line 1, in top-level template code
+    {% extends "templates/web.html" %}
+    ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "hrms frappe/frappe-v17-src/frappe/templates/web.html", line 1, in top-level template code
+    {% extends base_template_path %}
+    ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "hrms frappe/frappe-v17-src/frappe/templates/base.html", line 23, in top-level template code
+    {%- block head -%}
+  File "hrms frappe/frappe-v17-src/frappe/templates/base.html", line 24, in block 'head'
+    {% include "templates/includes/head.html" %}
+    ^^^^^^^^^^^^^^^^^^^^^^^
+  File "hrms frappe/frappe-v17-src/frappe/templates/includes/head.html", line 9, in top-level template code
+    {{ include_style('website.bundle.css') }}
+    ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "hrms frappe/frappe-bench/env/lib/python3.14/site-packages/jinja2/sandbox.py", line 401, in call
+    return __context.call(__obj, *args, **kwargs)
+           ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+  File "hrms frappe/frappe-v17-src/frappe/utils/jinja_globals.py", line 137, in include_style
+    path = bundled_asset(path)
+  File "hrms frappe/frappe-v17-src/frappe/utils/jinja_globals.py", line 155, in bundled_asset
+    path = bundled_assets.get(path) or path
+           ^^^^^^^^^^^^^^^^^^
+AttributeError: 'NoneType' object has no attribute 'get'
+
+2026-12-11 12:21:14,210 ERROR render-template Context Error
+Traceback (most recent call last):
+  File "hrms frappe/frappe-v17-src/frappe/website/serve.py", line 21, in get_response
+    return renderer_instance.render()
+           ~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "hrms frappe/frappe-v17-src/frappe/website/page_renderers/not_found_page.py", line 26, in render
+    return super().render()
+           ~~~~~~~~~~~~~~^^
+  File "hrms frappe/frappe-v17-src/frappe/website/page_renderers/template_page.py", line 82, in render
+    html = self.get_html()
+  File "hrms frappe/frappe-v17-src/frappe/website/utils.py", line 592, in cache_html_decorator
+    html = func(*args, **kwargs)
+  File "hrms frappe/frappe-v17-src/frappe/website/page_renderers/template_page.py", line 99, in get_html
+    html = self.render_template()
+  File "hrms frappe/frappe-v17-src/frappe/website/page_renderers/template_page.py", line 237, in render_template
+    html = frappe.render_template(
+    	self.source if src_modified else self.context.template, self.context, safe_render=safe_render
+    )
+  File "hrms frappe/frappe-v17-src/frappe/utils/jinja.py", line 156, in render_template
+    _throw_render_error(_("Context Error"), exc=e)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "hrms frappe/frappe-v17-src/frappe/utils/jinja.py", line 179, in _throw_render_error
+    frappe.throw(msg, title=title, exc=exc)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "hrms frappe/frappe-v17-src/frappe/utils/messages.py", line 160, in throw
+    msgprint(
+    ~~~~~~~~^
+    	msg,
+     ^^^^
+    ...<7 lines>...
+    	allow_dangerous_html=allow_dangerous_html,
+     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "hrms frappe/frappe-v17-src/frappe/utils/messages.py", line 119, in msgprint
+    _raise_exception()
+    ~~~~~~~~~~~~~~~~^^
+  File "hrms frappe/frappe-v17-src/frappe/utils/messages.py", line 59, in _raise_exception
+    raise exc
+  File "hrms frappe/frappe-v17-src/frappe/utils/jinja.py", line 154, in render_template
+    return compiled_template.render(context)
+           ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "hrms frappe/frappe-bench/env/lib/python3.14/site-packages/jinja2/environment.py", line 1295, in render
+    self.environment.handle_exception()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "hrms frappe/frappe-bench/env/lib/python3.14/site-packages/jinja2/environment.py", line 942, in handle_exception
+    raise rewrite_traceback_stack(source=source)
+  File "hrms frappe/frappe-v17-src/frappe/www/404.html", line 1, in top-level template code
+    {% extends "templates/web.html" %}
+    ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "hrms frappe/frappe-v17-src/frappe/templates/web.html", line 1, in top-level template code
+    {% extends base_template_path %}
+    ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "hrms frappe/frappe-v17-src/frappe/templates/base.html", line 23, in top-level template code
+    {%- block head -%}
+  File "hrms frappe/frappe-v17-src/frappe/templates/base.html", line 24, in block 'head'
+    {% include "templates/includes/head.html" %}
+    ^^^^^^^^^^^^^^^^^^^^^^^
+  File "hrms frappe/frappe-v17-src/frappe/templates/includes/head.html", line 9, in top-level template code
+    {{ include_style('website.bundle.css') }}
+    ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "hrms frappe/frappe-bench/env/lib/python3.14/site-packages/jinja2/sandbox.py", line 401, in call
+    return __context.call(__obj, *args, **kwargs)
+           ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+  File "hrms frappe/frappe-v17-src/frappe/utils/jinja_globals.py", line 137, in include_style
+    path = bundled_asset(path)
+  File "hrms frappe/frappe-v17-src/frappe/utils/jinja_globals.py", line 155, in bundled_asset
+    path = bundled_assets.get(path) or path
+           ^^^^^^^^^^^^^^^^^^
+AttributeError: There was an error while rendering this template.
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "hrms frappe/frappe-v17-src/frappe/app.py", line 151, in application
+    response = get_response()
+  File "hrms frappe/frappe-v17-src/frappe/website/serve.py", line 24, in get_response
+    return handle_exception(e, endpoint, path, http_status_code)
+  File "hrms frappe/frappe-v17-src/frappe/permissions.py", line 1091, in wrapper
+    return fn(e, *args, **kwargs)
+  File "hrms frappe/frappe-v17-src/frappe/website/serve.py", line 45, in handle_exception
+    return ErrorPage(exception=e).render()
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "hrms frappe/frappe-v17-src/frappe/website/page_renderers/template_page.py", line 82, in render
+    html = self.get_html()
+  File "hrms frappe/frappe-v17-src/frappe/website/utils.py", line 592, in cache_html_decorator
+    html = func(*args, **kwargs)
+  File "hrms frappe/frappe-v17-src/frappe/website/page_renderers/template_page.py", line 99, in get_html
+    html = self.render_template()
+  File "hrms frappe/frappe-v17-src/frappe/website/page_renderers/template_page.py", line 237, in render_template
+    html = frappe.render_template(
+    	self.source if src_modified else self.context.template, self.context, safe_render=safe_render
+    )
+  File "hrms frappe/frappe-v17-src/frappe/utils/jinja.py", line 156, in render_template
+    _throw_render_error(_("Context Error"), exc=e)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "hrms frappe/frappe-v17-src/frappe/utils/jinja.py", line 179, in _throw_render_error
+    frappe.throw(msg, title=title, exc=exc)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "hrms frappe/frappe-v17-src/frappe/utils/messages.py", line 160, in throw
+    msgprint(
+    ~~~~~~~~^
+    	msg,
+     ^^^^
+    ...<7 lines>...
+    	allow_dangerous_html=allow_dangerous_html,
+     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "hrms frappe/frappe-v17-src/frappe/utils/messages.py", line 119, in msgprint
+    _raise_exception()
+    ~~~~~~~~~~~~~~~~^^
+  File "hrms frappe/frappe-v17-src/frappe/utils/messages.py", line 59, in _raise_exception
+    raise exc
+  File "hrms frappe/frappe-v17-src/frappe/utils/jinja.py", line 154, in render_template
+    return compiled_template.render(context)
+           ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "hrms frappe/frappe-bench/env/lib/python3.14/site-packages/jinja2/environment.py", line 1295, in render
+    self.environment.handle_exception()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "hrms frappe/frappe-bench/env/lib/python3.14/site-packages/jinja2/environment.py", line 942, in handle_exception
+    raise rewrite_traceback_stack(source=source)
+  File "hrms frappe/frappe-v17-src/frappe/www/error.html", line 1, in top-level template code
+    {% extends "templates/web.html" %}
+    ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "hrms frappe/frappe-v17-src/frappe/templates/web.html", line 1, in top-level template code
+    {% extends base_template_path %}
+    ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "hrms frappe/frappe-v17-src/frappe/templates/base.html", line 23, in top-level template code
+    {%- block head -%}
+  File "hrms frappe/frappe-v17-src/frappe/templates/base.html", line 24, in block 'head'
+    {% include "templates/includes/head.html" %}
+    ^^^^^^^^^^^^^^^^^^^^^^^
+  File "hrms frappe/frappe-v17-src/frappe/templates/includes/head.html", line 9, in top-level template code
+    {{ include_style('website.bundle.css') }}
+    ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "hrms frappe/frappe-bench/env/lib/python3.14/site-packages/jinja2/sandbox.py", line 401, in call
+    return __context.call(__obj, *args, **kwargs)
+           ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+  File "hrms frappe/frappe-v17-src/frappe/utils/jinja_globals.py", line 137, in include_style
+    path = bundled_asset(path)
+  File "hrms frappe/frappe-v17-src/frappe/utils/jinja_globals.py", line 155, in bundled_asset
+    path = bundled_assets.get(path) or path
+           ^^^^^^^^^^^^^^^^^^
+AttributeError: There was an error while rendering this template.
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "hrms frappe/frappe-v17-src/frappe/utils/jinja.py", line 154, in render_template
+    return compiled_template.render(context)
+           ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "hrms frappe/frappe-bench/env/lib/python3.14/site-packages/jinja2/environment.py", line 1295, in render
+    self.environment.handle_exception()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "hrms frappe/frappe-bench/env/lib/python3.14/site-packages/jinja2/environment.py", line 942, in handle_exception
+    raise rewrite_traceback_stack(source=source)
+  File "hrms frappe/frappe-v17-src/frappe/www/error.html", line 1, in top-level template code
+    {% extends "templates/web.html" %}
+    ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "hrms frappe/frappe-v17-src/frappe/templates/web.html", line 1, in top-level template code
+    {% extends base_template_path %}
+    ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "hrms frappe/frappe-v17-src/frappe/templates/base.html", line 23, in top-level template code
+    {%- block head -%}
+  File "hrms frappe/frappe-v17-src/frappe/templates/base.html", line 24, in block 'head'
+    {% include "templates/includes/head.html" %}
+    ^^^^^^^^^^^^^^^^^^^^^^^
+  File "hrms frappe/frappe-v17-src/frappe/templates/includes/head.html", line 9, in top-level template code
+    {{ include_style('website.bundle.css') }}
+    ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "hrms frappe/frappe-bench/env/lib/python3.14/site-packages/jinja2/sandbox.py", line 401, in call
+    return __context.call(__obj, *args, **kwargs)
+           ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+  File "hrms frappe/frappe-v17-src/frappe/utils/jinja_globals.py", line 137, in include_style
+    path = bundled_asset(path)
+  File "hrms frappe/frappe-v17-src/frappe/utils/jinja_globals.py", line 155, in bundled_asset
+    path = bundled_assets.get(path) or path
+           ^^^^^^^^^^^^^^^^^^
+AttributeError: 'NoneType' object has no attribute 'get'
+
+2026-12-11 12:21:15,674 ERROR render-template Context Error
+Traceback (most recent call last):
+  File "hrms frappe/frappe-v17-src/frappe/utils/jinja.py", line 154, in render_template
+    return compiled_template.render(context)
+           ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "hrms frappe/frappe-bench/env/lib/python3.14/site-packages/jinja2/environment.py", line 1295, in render
+    self.environment.handle_exception()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "hrms frappe/frappe-bench/env/lib/python3.14/site-packages/jinja2/environment.py", line 942, in handle_exception
+    raise rewrite_traceback_stack(source=source)
+  File "hrms frappe/frappe-v17-src/frappe/www/login.html", line 90, in top-level template code
+    <p class="page-card-subtitle text-p-base text-ink-gray-6 mb-0">{{ _(subtitle) }}</p>
+    ^^^^^^^^^^^^^^^^^^^^^^^
+  File "hrms frappe/frappe-v17-src/frappe/templates/web.html", line 1, in top-level template code
+    {% extends base_template_path %}
+    ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "hrms frappe/frappe-v17-src/frappe/templates/base.html", line 23, in top-level template code
+    {%- block head -%}
+  File "hrms frappe/frappe-v17-src/frappe/templates/base.html", line 24, in block 'head'
+    {% include "templates/includes/head.html" %}
+    ^^^^^^^^^^^^^^^^^^^^^^^
+  File "hrms frappe/frappe-v17-src/frappe/templates/includes/head.html", line 9, in top-level template code
+    {{ include_style('website.bundle.css') }}
+    ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "hrms frappe/frappe-bench/env/lib/python3.14/site-packages/jinja2/sandbox.py", line 401, in call
+    return __context.call(__obj, *args, **kwargs)
+           ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+  File "hrms frappe/frappe-v17-src/frappe/utils/jinja_globals.py", line 137, in include_style
+    path = bundled_asset(path)
+  File "hrms frappe/frappe-v17-src/frappe/utils/jinja_globals.py", line 155, in bundled_asset
+    path = bundled_assets.get(path) or path
+           ^^^^^^^^^^^^^^^^^^
+AttributeError: 'NoneType' object has no attribute 'get'
+
+2026-12-11 12:21:15,720 ERROR render-template Context Error
+Traceback (most recent call last):
+  File "hrms frappe/frappe-v17-src/frappe/website/serve.py", line 21, in get_response
+    return renderer_instance.render()
+           ~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "hrms frappe/frappe-v17-src/frappe/website/page_renderers/template_page.py", line 82, in render
+    html = self.get_html()
+  File "hrms frappe/frappe-v17-src/frappe/website/utils.py", line 592, in cache_html_decorator
+    html = func(*args, **kwargs)
+  File "hrms frappe/frappe-v17-src/frappe/website/page_renderers/template_page.py", line 99, in get_html
+    html = self.render_template()
+  File "hrms frappe/frappe-v17-src/frappe/website/page_renderers/template_page.py", line 237, in render_template
+    html = frappe.render_template(
+    	self.source if src_modified else self.context.template, self.context, safe_render=safe_render
+    )
+  File "hrms frappe/frappe-v17-src/frappe/utils/jinja.py", line 156, in render_template
+    _throw_render_error(_("Context Error"), exc=e)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "hrms frappe/frappe-v17-src/frappe/utils/jinja.py", line 179, in _throw_render_error
+    frappe.throw(msg, title=title, exc=exc)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "hrms frappe/frappe-v17-src/frappe/utils/messages.py", line 160, in throw
+    msgprint(
+    ~~~~~~~~^
+    	msg,
+     ^^^^
+    ...<7 lines>...
+    	allow_dangerous_html=allow_dangerous_html,
+     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "hrms frappe/frappe-v17-src/frappe/utils/messages.py", line 119, in msgprint
+    _raise_exception()
+    ~~~~~~~~~~~~~~~~^^
+  File "hrms frappe/frappe-v17-src/frappe/utils/messages.py", line 59, in _raise_exception
+    raise exc
+  File "hrms frappe/frappe-v17-src/frappe/utils/jinja.py", line 154, in render_template
+    return compiled_template.render(context)
+           ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "hrms frappe/frappe-bench/env/lib/python3.14/site-packages/jinja2/environment.py", line 1295, in render
+    self.environment.handle_exception()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "hrms frappe/frappe-bench/env/lib/python3.14/site-packages/jinja2/environment.py", line 942, in handle_exception
+    raise rewrite_traceback_stack(source=source)
+  File "hrms frappe/frappe-v17-src/frappe/www/login.html", line 90, in top-level template code
+    <p class="page-card-subtitle text-p-base text-ink-gray-6 mb-0">{{ _(subtitle) }}</p>
+    ^^^^^^^^^^^^^^^^^^^^^^^
+  File "hrms frappe/frappe-v17-src/frappe/templates/web.html", line 1, in top-level template code
+    {% extends base_template_path %}
+    ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "hrms frappe/frappe-v17-src/frappe/templates/base.html", line 23, in top-level template code
+    {%- block head -%}
+  File "hrms frappe/frappe-v17-src/frappe/templates/base.html", line 24, in block 'head'
+    {% include "templates/includes/head.html" %}
+    ^^^^^^^^^^^^^^^^^^^^^^^
+  File "hrms frappe/frappe-v17-src/frappe/templates/includes/head.html", line 9, in top-level template code
+    {{ include_style('website.bundle.css') }}
+    ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "hrms frappe/frappe-bench/env/lib/python3.14/site-packages/jinja2/sandbox.py", line 401, in call
+    return __context.call(__obj, *args, **kwargs)
+           ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+  File "hrms frappe/frappe-v17-src/frappe/utils/jinja_globals.py", line 137, in include_style
+    path = bundled_asset(path)
+  File "hrms frappe/frappe-v17-src/frappe/utils/jinja_globals.py", line 155, in bundled_asset
+    path = bundled_assets.get(path) or path
+           ^^^^^^^^^^^^^^^^^^
+AttributeError: There was an error while rendering this template.
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "hrms frappe/frappe-v17-src/frappe/utils/jinja.py", line 154, in render_template
+    return compiled_template.render(context)
+           ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "hrms frappe/frappe-bench/env/lib/python3.14/site-packages/jinja2/environment.py", line 1295, in render
+    self.environment.handle_exception()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "hrms frappe/frappe-bench/env/lib/python3.14/site-packages/jinja2/environment.py", line 942, in handle_exception
+    raise rewrite_traceback_stack(source=source)
+  File "hrms frappe/frappe-v17-src/frappe/www/error.html", line 1, in top-level template code
+    {% extends "templates/web.html" %}
+    ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "hrms frappe/frappe-v17-src/frappe/templates/web.html", line 1, in top-level template code
+    {% extends base_template_path %}
+    ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "hrms frappe/frappe-v17-src/frappe/templates/base.html", line 23, in top-level template code
+    {%- block head -%}
+  File "hrms frappe/frappe-v17-src/frappe/templates/base.html", line 24, in block 'head'
+    {% include "templates/includes/head.html" %}
+    ^^^^^^^^^^^^^^^^^^^^^^^
+  File "hrms frappe/frappe-v17-src/frappe/templates/includes/head.html", line 9, in top-level template code
+    {{ include_style('website.bundle.css') }}
+    ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "hrms frappe/frappe-bench/env/lib/python3.14/site-packages/jinja2/sandbox.py", line 401, in call
+    return __context.call(__obj, *args, **kwargs)
+           ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+  File "hrms frappe/frappe-v17-src/frappe/utils/jinja_globals.py", line 137, in include_style
+    path = bundled_asset(path)
+  File "hrms frappe/frappe-v17-src/frappe/utils/jinja_globals.py", line 155, in bundled_asset
+    path = bundled_assets.get(path) or path
+           ^^^^^^^^^^^^^^^^^^
+AttributeError: 'NoneType' object has no attribute 'get'
+
+2026-12-11 12:21:15,749 ERROR render-template Context Error
+Traceback (most recent call last):
+  File "hrms frappe/frappe-v17-src/frappe/website/serve.py", line 21, in get_response
+    return renderer_instance.render()
+           ~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "hrms frappe/frappe-v17-src/frappe/website/page_renderers/template_page.py", line 82, in render
+    html = self.get_html()
+  File "hrms frappe/frappe-v17-src/frappe/website/utils.py", line 592, in cache_html_decorator
+    html = func(*args, **kwargs)
+  File "hrms frappe/frappe-v17-src/frappe/website/page_renderers/template_page.py", line 99, in get_html
+    html = self.render_template()
+  File "hrms frappe/frappe-v17-src/frappe/website/page_renderers/template_page.py", line 237, in render_template
+    html = frappe.render_template(
+    	self.source if src_modified else self.context.template, self.context, safe_render=safe_render
+    )
+  File "hrms frappe/frappe-v17-src/frappe/utils/jinja.py", line 156, in render_template
+    _throw_render_error(_("Context Error"), exc=e)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "hrms frappe/frappe-v17-src/frappe/utils/jinja.py", line 179, in _throw_render_error
+    frappe.throw(msg, title=title, exc=exc)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "hrms frappe/frappe-v17-src/frappe/utils/messages.py", line 160, in throw
+    msgprint(
+    ~~~~~~~~^
+    	msg,
+     ^^^^
+    ...<7 lines>...
+    	allow_dangerous_html=allow_dangerous_html,
+     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "hrms frappe/frappe-v17-src/frappe/utils/messages.py", line 119, in msgprint
+    _raise_exception()
+    ~~~~~~~~~~~~~~~~^^
+  File "hrms frappe/frappe-v17-src/frappe/utils/messages.py", line 59, in _raise_exception
+    raise exc
+  File "hrms frappe/frappe-v17-src/frappe/utils/jinja.py", line 154, in render_template
+    return compiled_template.render(context)
+           ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "hrms frappe/frappe-bench/env/lib/python3.14/site-packages/jinja2/environment.py", line 1295, in render
+    self.environment.handle_exception()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "hrms frappe/frappe-bench/env/lib/python3.14/site-packages/jinja2/environment.py", line 942, in handle_exception
+    raise rewrite_traceback_stack(source=source)
+  File "hrms frappe/frappe-v17-src/frappe/www/login.html", line 90, in top-level template code
+    <p class="page-card-subtitle text-p-base text-ink-gray-6 mb-0">{{ _(subtitle) }}</p>
+    ^^^^^^^^^^^^^^^^^^^^^^^
+  File "hrms frappe/frappe-v17-src/frappe/templates/web.html", line 1, in top-level template code
+    {% extends base_template_path %}
+    ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "hrms frappe/frappe-v17-src/frappe/templates/base.html", line 23, in top-level template code
+    {%- block head -%}
+  File "hrms frappe/frappe-v17-src/frappe/templates/base.html", line 24, in block 'head'
+    {% include "templates/includes/head.html" %}
+    ^^^^^^^^^^^^^^^^^^^^^^^
+  File "hrms frappe/frappe-v17-src/frappe/templates/includes/head.html", line 9, in top-level template code
+    {{ include_style('website.bundle.css') }}
+    ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "hrms frappe/frappe-bench/env/lib/python3.14/site-packages/jinja2/sandbox.py", line 401, in call
+    return __context.call(__obj, *args, **kwargs)
+           ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+  File "hrms frappe/frappe-v17-src/frappe/utils/jinja_globals.py", line 137, in include_style
+    path = bundled_asset(path)
+  File "hrms frappe/frappe-v17-src/frappe/utils/jinja_globals.py", line 155, in bundled_asset
+    path = bundled_assets.get(path) or path
+           ^^^^^^^^^^^^^^^^^^
+AttributeError: There was an error while rendering this template.
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "hrms frappe/frappe-v17-src/frappe/app.py", line 151, in application
+    response = get_response()
+  File "hrms frappe/frappe-v17-src/frappe/website/serve.py", line 24, in get_response
+    return handle_exception(e, endpoint, path, http_status_code)
+  File "hrms frappe/frappe-v17-src/frappe/permissions.py", line 1091, in wrapper
+    return fn(e, *args, **kwargs)
+  File "hrms frappe/frappe-v17-src/frappe/website/serve.py", line 45, in handle_exception
+    return ErrorPage(exception=e).render()
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "hrms frappe/frappe-v17-src/frappe/website/page_renderers/template_page.py", line 82, in render
+    html = self.get_html()
+  File "hrms frappe/frappe-v17-src/frappe/website/utils.py", line 592, in cache_html_decorator
+    html = func(*args, **kwargs)
+  File "hrms frappe/frappe-v17-src/frappe/website/page_renderers/template_page.py", line 99, in get_html
+    html = self.render_template()
+  File "hrms frappe/frappe-v17-src/frappe/website/page_renderers/template_page.py", line 237, in render_template
+    html = frappe.render_template(
+    	self.source if src_modified else self.context.template, self.context, safe_render=safe_render
+    )
+  File "hrms frappe/frappe-v17-src/frappe/utils/jinja.py", line 156, in render_template
+    _throw_render_error(_("Context Error"), exc=e)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "hrms frappe/frappe-v17-src/frappe/utils/jinja.py", line 179, in _throw_render_error
+    frappe.throw(msg, title=title, exc=exc)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "hrms frappe/frappe-v17-src/frappe/utils/messages.py", line 160, in throw
+    msgprint(
+    ~~~~~~~~^
+    	msg,
+     ^^^^
+    ...<7 lines>...
+    	allow_dangerous_html=allow_dangerous_html,
+     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "hrms frappe/frappe-v17-src/frappe/utils/messages.py", line 119, in msgprint
+    _raise_exception()
+    ~~~~~~~~~~~~~~~~^^
+  File "hrms frappe/frappe-v17-src/frappe/utils/messages.py", line 59, in _raise_exception
+    raise exc
+  File "hrms frappe/frappe-v17-src/frappe/utils/jinja.py", line 154, in render_template
+    return compiled_template.render(context)
+           ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "hrms frappe/frappe-bench/env/lib/python3.14/site-packages/jinja2/environment.py", line 1295, in render
+    self.environment.handle_exception()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "hrms frappe/frappe-bench/env/lib/python3.14/site-packages/jinja2/environment.py", line 942, in handle_exception
+    raise rewrite_traceback_stack(source=source)
+  File "hrms frappe/frappe-v17-src/frappe/www/error.html", line 1, in top-level template code
+    {% extends "templates/web.html" %}
+    ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "hrms frappe/frappe-v17-src/frappe/templates/web.html", line 1, in top-level template code
+    {% extends base_template_path %}
+    ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "hrms frappe/frappe-v17-src/frappe/templates/base.html", line 23, in top-level template code
+    {%- block head -%}
+  File "hrms frappe/frappe-v17-src/frappe/templates/base.html", line 24, in block 'head'
+    {% include "templates/includes/head.html" %}
+    ^^^^^^^^^^^^^^^^^^^^^^^
+  File "hrms frappe/frappe-v17-src/frappe/templates/includes/head.html", line 9, in top-level template code
+    {{ include_style('website.bundle.css') }}
+    ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "hrms frappe/frappe-bench/env/lib/python3.14/site-packages/jinja2/sandbox.py", line 401, in call
+    return __context.call(__obj, *args, **kwargs)
+           ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+  File "hrms frappe/frappe-v17-src/frappe/utils/jinja_globals.py", line 137, in include_style
+    path = bundled_asset(path)
+  File "hrms frappe/frappe-v17-src/frappe/utils/jinja_globals.py", line 155, in bundled_asset
+    path = bundled_assets.get(path) or path
+           ^^^^^^^^^^^^^^^^^^
+AttributeError: There was an error while rendering this template.
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "hrms frappe/frappe-v17-src/frappe/utils/jinja.py", line 154, in render_template
+    return compiled_template.render(context)
+           ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "hrms frappe/frappe-bench/env/lib/python3.14/site-packages/jinja2/environment.py", line 1295, in render
+    self.environment.handle_exception()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "hrms frappe/frappe-bench/env/lib/python3.14/site-packages/jinja2/environment.py", line 942, in handle_exception
+    raise rewrite_traceback_stack(source=source)
+  File "hrms frappe/frappe-v17-src/frappe/www/error.html", line 1, in top-level template code
+    {% extends "templates/web.html" %}
+    ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "hrms frappe/frappe-v17-src/frappe/templates/web.html", line 1, in top-level template code
+    {% extends base_template_path %}
+    ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "hrms frappe/frappe-v17-src/frappe/templates/base.html", line 23, in top-level template code
+    {%- block head -%}
+  File "hrms frappe/frappe-v17-src/frappe/templates/base.html", line 24, in block 'head'
+    {% include "templates/includes/head.html" %}
+    ^^^^^^^^^^^^^^^^^^^^^^^
+  File "hrms frappe/frappe-v17-src/frappe/templates/includes/head.html", line 9, in top-level template code
+    {{ include_style('website.bundle.css') }}
+    ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "hrms frappe/frappe-bench/env/lib/python3.14/site-packages/jinja2/sandbox.py", line 401, in call
+    return __context.call(__obj, *args, **kwargs)
+           ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+  File "hrms frappe/frappe-v17-src/frappe/utils/jinja_globals.py", line 137, in include_style
+    path = bundled_asset(path)
+  File "hrms frappe/frappe-v17-src/frappe/utils/jinja_globals.py", line 155, in bundled_asset
+    path = bundled_assets.get(path) or path
+           ^^^^^^^^^^^^^^^^^^
+AttributeError: 'NoneType' object has no attribute 'get'
+
+2026-12-11 12:21:16,252 ERROR render-template Context Error
+Traceback (most recent call last):
+  File "hrms frappe/frappe-v17-src/frappe/utils/jinja.py", line 154, in render_template
+    return compiled_template.render(context)
+           ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "hrms frappe/frappe-bench/env/lib/python3.14/site-packages/jinja2/environment.py", line 1295, in render
+    self.environment.handle_exception()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "hrms frappe/frappe-bench/env/lib/python3.14/site-packages/jinja2/environment.py", line 942, in handle_exception
+    raise rewrite_traceback_stack(source=source)
+  File "hrms frappe/frappe-v17-src/frappe/www/404.html", line 1, in top-level template code
+    {% extends "templates/web.html" %}
+    ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "hrms frappe/frappe-v17-src/frappe/templates/web.html", line 1, in top-level template code
+    {% extends base_template_path %}
+    ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "hrms frappe/frappe-v17-src/frappe/templates/base.html", line 23, in top-level template code
+    {%- block head -%}
+  File "hrms frappe/frappe-v17-src/frappe/templates/base.html", line 24, in block 'head'
+    {% include "templates/includes/head.html" %}
+    ^^^^^^^^^^^^^^^^^^^^^^^
+  File "hrms frappe/frappe-v17-src/frappe/templates/includes/head.html", line 9, in top-level template code
+    {{ include_style('website.bundle.css') }}
+    ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "hrms frappe/frappe-bench/env/lib/python3.14/site-packages/jinja2/sandbox.py", line 401, in call
+    return __context.call(__obj, *args, **kwargs)
+           ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+  File "hrms frappe/frappe-v17-src/frappe/utils/jinja_globals.py", line 137, in include_style
+    path = bundled_asset(path)
+  File "hrms frappe/frappe-v17-src/frappe/utils/jinja_globals.py", line 155, in bundled_asset
+    path = bundled_assets.get(path) or path
+           ^^^^^^^^^^^^^^^^^^
+AttributeError: 'NoneType' object has no attribute 'get'
+
+2026-12-11 12:21:16,267 ERROR render-template Context Error
+Traceback (most recent call last):
+  File "hrms frappe/frappe-v17-src/frappe/website/serve.py", line 21, in get_response
+    return renderer_instance.render()
+           ~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "hrms frappe/frappe-v17-src/frappe/website/page_renderers/not_found_page.py", line 26, in render
+    return super().render()
+           ~~~~~~~~~~~~~~^^
+  File "hrms frappe/frappe-v17-src/frappe/website/page_renderers/template_page.py", line 82, in render
+    html = self.get_html()
+  File "hrms frappe/frappe-v17-src/frappe/website/utils.py", line 592, in cache_html_decorator
+    html = func(*args, **kwargs)
+  File "hrms frappe/frappe-v17-src/frappe/website/page_renderers/template_page.py", line 99, in get_html
+    html = self.render_template()
+  File "hrms frappe/frappe-v17-src/frappe/website/page_renderers/template_page.py", line 237, in render_template
+    html = frappe.render_template(
+    	self.source if src_modified else self.context.template, self.context, safe_render=safe_render
+    )
+  File "hrms frappe/frappe-v17-src/frappe/utils/jinja.py", line 156, in render_template
+    _throw_render_error(_("Context Error"), exc=e)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "hrms frappe/frappe-v17-src/frappe/utils/jinja.py", line 179, in _throw_render_error
+    frappe.throw(msg, title=title, exc=exc)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "hrms frappe/frappe-v17-src/frappe/utils/messages.py", line 160, in throw
+    msgprint(
+    ~~~~~~~~^
+    	msg,
+     ^^^^
+    ...<7 lines>...
+    	allow_dangerous_html=allow_dangerous_html,
+     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "hrms frappe/frappe-v17-src/frappe/utils/messages.py", line 119, in msgprint
+    _raise_exception()
+    ~~~~~~~~~~~~~~~~^^
+  File "hrms frappe/frappe-v17-src/frappe/utils/messages.py", line 59, in _raise_exception
+    raise exc
+  File "hrms frappe/frappe-v17-src/frappe/utils/jinja.py", line 154, in render_template
+    return compiled_template.render(context)
+           ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "hrms frappe/frappe-bench/env/lib/python3.14/site-packages/jinja2/environment.py", line 1295, in render
+    self.environment.handle_exception()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "hrms frappe/frappe-bench/env/lib/python3.14/site-packages/jinja2/environment.py", line 942, in handle_exception
+    raise rewrite_traceback_stack(source=source)
+  File "hrms frappe/frappe-v17-src/frappe/www/404.html", line 1, in top-level template code
+    {% extends "templates/web.html" %}
+    ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "hrms frappe/frappe-v17-src/frappe/templates/web.html", line 1, in top-level template code
+    {% extends base_template_path %}
+    ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "hrms frappe/frappe-v17-src/frappe/templates/base.html", line 23, in top-level template code
+    {%- block head -%}
+  File "hrms frappe/frappe-v17-src/frappe/templates/base.html", line 24, in block 'head'
+    {% include "templates/includes/head.html" %}
+    ^^^^^^^^^^^^^^^^^^^^^^^
+  File "hrms frappe/frappe-v17-src/frappe/templates/includes/head.html", line 9, in top-level template code
+    {{ include_style('website.bundle.css') }}
+    ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "hrms frappe/frappe-bench/env/lib/python3.14/site-packages/jinja2/sandbox.py", line 401, in call
+    return __context.call(__obj, *args, **kwargs)
+           ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+  File "hrms frappe/frappe-v17-src/frappe/utils/jinja_globals.py", line 137, in include_style
+    path = bundled_asset(path)
+  File "hrms frappe/frappe-v17-src/frappe/utils/jinja_globals.py", line 155, in bundled_asset
+    path = bundled_assets.get(path) or path
+           ^^^^^^^^^^^^^^^^^^
+AttributeError: There was an error while rendering this template.
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "hrms frappe/frappe-v17-src/frappe/utils/jinja.py", line 154, in render_template
+    return compiled_template.render(context)
+           ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "hrms frappe/frappe-bench/env/lib/python3.14/site-packages/jinja2/environment.py", line 1295, in render
+    self.environment.handle_exception()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "hrms frappe/frappe-bench/env/lib/python3.14/site-packages/jinja2/environment.py", line 942, in handle_exception
+    raise rewrite_traceback_stack(source=source)
+  File "hrms frappe/frappe-v17-src/frappe/www/error.html", line 1, in top-level template code
+    {% extends "templates/web.html" %}
+    ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "hrms frappe/frappe-v17-src/frappe/templates/web.html", line 1, in top-level template code
+    {% extends base_template_path %}
+    ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "hrms frappe/frappe-v17-src/frappe/templates/base.html", line 23, in top-level template code
+    {%- block head -%}
+  File "hrms frappe/frappe-v17-src/frappe/templates/base.html", line 24, in block 'head'
+    {% include "templates/includes/head.html" %}
+    ^^^^^^^^^^^^^^^^^^^^^^^
+  File "hrms frappe/frappe-v17-src/frappe/templates/includes/head.html", line 9, in top-level template code
+    {{ include_style('website.bundle.css') }}
+    ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "hrms frappe/frappe-bench/env/lib/python3.14/site-packages/jinja2/sandbox.py", line 401, in call
+    return __context.call(__obj, *args, **kwargs)
+           ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+  File "hrms frappe/frappe-v17-src/frappe/utils/jinja_globals.py", line 137, in include_style
+    path = bundled_asset(path)
+  File "hrms frappe/frappe-v17-src/frappe/utils/jinja_globals.py", line 155, in bundled_asset
+    path = bundled_assets.get(path) or path
+           ^^^^^^^^^^^^^^^^^^
+AttributeError: 'NoneType' object has no attribute 'get'
+
+2026-12-11 12:21:16,281 ERROR render-template Context Error
+Traceback (most recent call last):
+  File "hrms frappe/frappe-v17-src/frappe/website/serve.py", line 21, in get_response
+    return renderer_instance.render()
+           ~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "hrms frappe/frappe-v17-src/frappe/website/page_renderers/not_found_page.py", line 26, in render
+    return super().render()
+           ~~~~~~~~~~~~~~^^
+  File "hrms frappe/frappe-v17-src/frappe/website/page_renderers/template_page.py", line 82, in render
+    html = self.get_html()
+  File "hrms frappe/frappe-v17-src/frappe/website/utils.py", line 592, in cache_html_decorator
+    html = func(*args, **kwargs)
+  File "hrms frappe/frappe-v17-src/frappe/website/page_renderers/template_page.py", line 99, in get_html
+    html = self.render_template()
+  File "hrms frappe/frappe-v17-src/frappe/website/page_renderers/template_page.py", line 237, in render_template
+    html = frappe.render_template(
+    	self.source if src_modified else self.context.template, self.context, safe_render=safe_render
+    )
+  File "hrms frappe/frappe-v17-src/frappe/utils/jinja.py", line 156, in render_template
+    _throw_render_error(_("Context Error"), exc=e)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "hrms frappe/frappe-v17-src/frappe/utils/jinja.py", line 179, in _throw_render_error
+    frappe.throw(msg, title=title, exc=exc)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "hrms frappe/frappe-v17-src/frappe/utils/messages.py", line 160, in throw
+    msgprint(
+    ~~~~~~~~^
+    	msg,
+     ^^^^
+    ...<7 lines>...
+    	allow_dangerous_html=allow_dangerous_html,
+     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "hrms frappe/frappe-v17-src/frappe/utils/messages.py", line 119, in msgprint
+    _raise_exception()
+    ~~~~~~~~~~~~~~~~^^
+  File "hrms frappe/frappe-v17-src/frappe/utils/messages.py", line 59, in _raise_exception
+    raise exc
+  File "hrms frappe/frappe-v17-src/frappe/utils/jinja.py", line 154, in render_template
+    return compiled_template.render(context)
+           ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "hrms frappe/frappe-bench/env/lib/python3.14/site-packages/jinja2/environment.py", line 1295, in render
+    self.environment.handle_exception()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "hrms frappe/frappe-bench/env/lib/python3.14/site-packages/jinja2/environment.py", line 942, in handle_exception
+    raise rewrite_traceback_stack(source=source)
+  File "hrms frappe/frappe-v17-src/frappe/www/404.html", line 1, in top-level template code
+    {% extends "templates/web.html" %}
+    ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "hrms frappe/frappe-v17-src/frappe/templates/web.html", line 1, in top-level template code
+    {% extends base_template_path %}
+    ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "hrms frappe/frappe-v17-src/frappe/templates/base.html", line 23, in top-level template code
+    {%- block head -%}
+  File "hrms frappe/frappe-v17-src/frappe/templates/base.html", line 24, in block 'head'
+    {% include "templates/includes/head.html" %}
+    ^^^^^^^^^^^^^^^^^^^^^^^
+  File "hrms frappe/frappe-v17-src/frappe/templates/includes/head.html", line 9, in top-level template code
+    {{ include_style('website.bundle.css') }}
+    ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "hrms frappe/frappe-bench/env/lib/python3.14/site-packages/jinja2/sandbox.py", line 401, in call
+    return __context.call(__obj, *args, **kwargs)
+           ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+  File "hrms frappe/frappe-v17-src/frappe/utils/jinja_globals.py", line 137, in include_style
+    path = bundled_asset(path)
+  File "hrms frappe/frappe-v17-src/frappe/utils/jinja_globals.py", line 155, in bundled_asset
+    path = bundled_assets.get(path) or path
+           ^^^^^^^^^^^^^^^^^^
+AttributeError: There was an error while rendering this template.
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "hrms frappe/frappe-v17-src/frappe/app.py", line 151, in application
+    response = get_response()
+  File "hrms frappe/frappe-v17-src/frappe/website/serve.py", line 24, in get_response
+    return handle_exception(e, endpoint, path, http_status_code)
+  File "hrms frappe/frappe-v17-src/frappe/permissions.py", line 1091, in wrapper
+    return fn(e, *args, **kwargs)
+  File "hrms frappe/frappe-v17-src/frappe/website/serve.py", line 45, in handle_exception
+    return ErrorPage(exception=e).render()
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "hrms frappe/frappe-v17-src/frappe/website/page_renderers/template_page.py", line 82, in render
+    html = self.get_html()
+  File "hrms frappe/frappe-v17-src/frappe/website/utils.py", line 592, in cache_html_decorator
+    html = func(*args, **kwargs)
+  File "hrms frappe/frappe-v17-src/frappe/website/page_renderers/template_page.py", line 99, in get_html
+    html = self.render_template()
+  File "hrms frappe/frappe-v17-src/frappe/website/page_renderers/template_page.py", line 237, in render_template
+    html = frappe.render_template(
+    	self.source if src_modified else self.context.template, self.context, safe_render=safe_render
+    )
+  File "hrms frappe/frappe-v17-src/frappe/utils/jinja.py", line 156, in render_template
+    _throw_render_error(_("Context Error"), exc=e)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "hrms frappe/frappe-v17-src/frappe/utils/jinja.py", line 179, in _throw_render_error
+    frappe.throw(msg, title=title, exc=exc)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "hrms frappe/frappe-v17-src/frappe/utils/messages.py", line 160, in throw
+    msgprint(
+    ~~~~~~~~^
+    	msg,
+     ^^^^
+    ...<7 lines>...
+    	allow_dangerous_html=allow_dangerous_html,
+     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "hrms frappe/frappe-v17-src/frappe/utils/messages.py", line 119, in msgprint
+    _raise_exception()
+    ~~~~~~~~~~~~~~~~^^
+  File "hrms frappe/frappe-v17-src/frappe/utils/messages.py", line 59, in _raise_exception
+    raise exc
+  File "hrms frappe/frappe-v17-src/frappe/utils/jinja.py", line 154, in render_template
+    return compiled_template.render(context)
+           ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "hrms frappe/frappe-bench/env/lib/python3.14/site-packages/jinja2/environment.py", line 1295, in render
+    self.environment.handle_exception()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "hrms frappe/frappe-bench/env/lib/python3.14/site-packages/jinja2/environment.py", line 942, in handle_exception
+    raise rewrite_traceback_stack(source=source)
+  File "hrms frappe/frappe-v17-src/frappe/www/error.html", line 1, in top-level template code
+    {% extends "templates/web.html" %}
+    ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "hrms frappe/frappe-v17-src/frappe/templates/web.html", line 1, in top-level template code
+    {% extends base_template_path %}
+    ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "hrms frappe/frappe-v17-src/frappe/templates/base.html", line 23, in top-level template code
+    {%- block head -%}
+  File "hrms frappe/frappe-v17-src/frappe/templates/base.html", line 24, in block 'head'
+    {% include "templates/includes/head.html" %}
+    ^^^^^^^^^^^^^^^^^^^^^^^
+  File "hrms frappe/frappe-v17-src/frappe/templates/includes/head.html", line 9, in top-level template code
+    {{ include_style('website.bundle.css') }}
+    ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "hrms frappe/frappe-bench/env/lib/python3.14/site-packages/jinja2/sandbox.py", line 401, in call
+    return __context.call(__obj, *args, **kwargs)
+           ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+  File "hrms frappe/frappe-v17-src/frappe/utils/jinja_globals.py", line 137, in include_style
+    path = bundled_asset(path)
+  File "hrms frappe/frappe-v17-src/frappe/utils/jinja_globals.py", line 155, in bundled_asset
+    path = bundled_assets.get(path) or path
+           ^^^^^^^^^^^^^^^^^^
+AttributeError: There was an error while rendering this template.
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "hrms frappe/frappe-v17-src/frappe/utils/jinja.py", line 154, in render_template
+    return compiled_template.render(context)
+           ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "hrms frappe/frappe-bench/env/lib/python3.14/site-packages/jinja2/environment.py", line 1295, in render
+    self.environment.handle_exception()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "hrms frappe/frappe-bench/env/lib/python3.14/site-packages/jinja2/environment.py", line 942, in handle_exception
+    raise rewrite_traceback_stack(source=source)
+  File "hrms frappe/frappe-v17-src/frappe/www/error.html", line 1, in top-level template code
+    {% extends "templates/web.html" %}
+    ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "hrms frappe/frappe-v17-src/frappe/templates/web.html", line 1, in top-level template code
+    {% extends base_template_path %}
+    ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "hrms frappe/frappe-v17-src/frappe/templates/base.html", line 23, in top-level template code
+    {%- block head -%}
+  File "hrms frappe/frappe-v17-src/frappe/templates/base.html", line 24, in block 'head'
+    {% include "templates/includes/head.html" %}
+    ^^^^^^^^^^^^^^^^^^^^^^^
+  File "hrms frappe/frappe-v17-src/frappe/templates/includes/head.html", line 9, in top-level template code
+    {{ include_style('website.bundle.css') }}
+    ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "hrms frappe/frappe-bench/env/lib/python3.14/site-packages/jinja2/sandbox.py", line 401, in call
+    return __context.call(__obj, *args, **kwargs)
+           ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+  File "hrms frappe/frappe-v17-src/frappe/utils/jinja_globals.py", line 137, in include_style
+    path = bundled_asset(path)
+  File "hrms frappe/frappe-v17-src/frappe/utils/jinja_globals.py", line 155, in bundled_asset
+    path = bundled_assets.get(path) or path
+           ^^^^^^^^^^^^^^^^^^
+AttributeError: 'NoneType' object has no attribute 'get'
+
+2026-12-11 12:21:16,412 ERROR render-template Context Error
+Traceback (most recent call last):
+  File "hrms frappe/frappe-v17-src/frappe/utils/jinja.py", line 154, in render_template
+    return compiled_template.render(context)
+           ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "hrms frappe/frappe-bench/env/lib/python3.14/site-packages/jinja2/environment.py", line 1295, in render
+    self.environment.handle_exception()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "hrms frappe/frappe-bench/env/lib/python3.14/site-packages/jinja2/environment.py", line 942, in handle_exception
+    raise rewrite_traceback_stack(source=source)
+  File "hrms frappe/frappe-v17-src/frappe/www/404.html", line 1, in top-level template code
+    {% extends "templates/web.html" %}
+    ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "hrms frappe/frappe-v17-src/frappe/templates/web.html", line 1, in top-level template code
+    {% extends base_template_path %}
+    ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "hrms frappe/frappe-v17-src/frappe/templates/base.html", line 23, in top-level template code
+    {%- block head -%}
+  File "hrms frappe/frappe-v17-src/frappe/templates/base.html", line 24, in block 'head'
+    {% include "templates/includes/head.html" %}
+    ^^^^^^^^^^^^^^^^^^^^^^^
+  File "hrms frappe/frappe-v17-src/frappe/templates/includes/head.html", line 9, in top-level template code
+    {{ include_style('website.bundle.css') }}
+    ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "hrms frappe/frappe-bench/env/lib/python3.14/site-packages/jinja2/sandbox.py", line 401, in call
+    return __context.call(__obj, *args, **kwargs)
+           ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+  File "hrms frappe/frappe-v17-src/frappe/utils/jinja_globals.py", line 137, in include_style
+    path = bundled_asset(path)
+  File "hrms frappe/frappe-v17-src/frappe/utils/jinja_globals.py", line 155, in bundled_asset
+    path = bundled_assets.get(path) or path
+           ^^^^^^^^^^^^^^^^^^
+AttributeError: 'NoneType' object has no attribute 'get'
+
+2026-12-11 12:21:16,437 ERROR render-template Context Error
+Traceback (most recent call last):
+  File "hrms frappe/frappe-v17-src/frappe/website/serve.py", line 21, in get_response
+    return renderer_instance.render()
+           ~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "hrms frappe/frappe-v17-src/frappe/website/page_renderers/not_found_page.py", line 26, in render
+    return super().render()
+           ~~~~~~~~~~~~~~^^
+  File "hrms frappe/frappe-v17-src/frappe/website/page_renderers/template_page.py", line 82, in render
+    html = self.get_html()
+  File "hrms frappe/frappe-v17-src/frappe/website/utils.py", line 592, in cache_html_decorator
+    html = func(*args, **kwargs)
+  File "hrms frappe/frappe-v17-src/frappe/website/page_renderers/template_page.py", line 99, in get_html
+    html = self.render_template()
+  File "hrms frappe/frappe-v17-src/frappe/website/page_renderers/template_page.py", line 237, in render_template
+    html = frappe.render_template(
+    	self.source if src_modified else self.context.template, self.context, safe_render=safe_render
+    )
+  File "hrms frappe/frappe-v17-src/frappe/utils/jinja.py", line 156, in render_template
+    _throw_render_error(_("Context Error"), exc=e)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "hrms frappe/frappe-v17-src/frappe/utils/jinja.py", line 179, in _throw_render_error
+    frappe.throw(msg, title=title, exc=exc)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "hrms frappe/frappe-v17-src/frappe/utils/messages.py", line 160, in throw
+    msgprint(
+    ~~~~~~~~^
+    	msg,
+     ^^^^
+    ...<7 lines>...
+    	allow_dangerous_html=allow_dangerous_html,
+     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "hrms frappe/frappe-v17-src/frappe/utils/messages.py", line 119, in msgprint
+    _raise_exception()
+    ~~~~~~~~~~~~~~~~^^
+  File "hrms frappe/frappe-v17-src/frappe/utils/messages.py", line 59, in _raise_exception
+    raise exc
+  File "hrms frappe/frappe-v17-src/frappe/utils/jinja.py", line 154, in render_template
+    return compiled_template.render(context)
+           ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "hrms frappe/frappe-bench/env/lib/python3.14/site-packages/jinja2/environment.py", line 1295, in render
+    self.environment.handle_exception()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "hrms frappe/frappe-bench/env/lib/python3.14/site-packages/jinja2/environment.py", line 942, in handle_exception
+    raise rewrite_traceback_stack(source=source)
+  File "hrms frappe/frappe-v17-src/frappe/www/404.html", line 1, in top-level template code
+    {% extends "templates/web.html" %}
+    ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "hrms frappe/frappe-v17-src/frappe/templates/web.html", line 1, in top-level template code
+    {% extends base_template_path %}
+    ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "hrms frappe/frappe-v17-src/frappe/templates/base.html", line 23, in top-level template code
+    {%- block head -%}
+  File "hrms frappe/frappe-v17-src/frappe/templates/base.html", line 24, in block 'head'
+    {% include "templates/includes/head.html" %}
+    ^^^^^^^^^^^^^^^^^^^^^^^
+  File "hrms frappe/frappe-v17-src/frappe/templates/includes/head.html", line 9, in top-level template code
+    {{ include_style('website.bundle.css') }}
+    ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "hrms frappe/frappe-bench/env/lib/python3.14/site-packages/jinja2/sandbox.py", line 401, in call
+    return __context.call(__obj, *args, **kwargs)
+           ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+  File "hrms frappe/frappe-v17-src/frappe/utils/jinja_globals.py", line 137, in include_style
+    path = bundled_asset(path)
+  File "hrms frappe/frappe-v17-src/frappe/utils/jinja_globals.py", line 155, in bundled_asset
+    path = bundled_assets.get(path) or path
+           ^^^^^^^^^^^^^^^^^^
+AttributeError: There was an error while rendering this template.
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "hrms frappe/frappe-v17-src/frappe/utils/jinja.py", line 154, in render_template
+    return compiled_template.render(context)
+           ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "hrms frappe/frappe-bench/env/lib/python3.14/site-packages/jinja2/environment.py", line 1295, in render
+    self.environment.handle_exception()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "hrms frappe/frappe-bench/env/lib/python3.14/site-packages/jinja2/environment.py", line 942, in handle_exception
+    raise rewrite_traceback_stack(source=source)
+  File "hrms frappe/frappe-v17-src/frappe/www/error.html", line 1, in top-level template code
+    {% extends "templates/web.html" %}
+    ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "hrms frappe/frappe-v17-src/frappe/templates/web.html", line 1, in top-level template code
+    {% extends base_template_path %}
+    ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "hrms frappe/frappe-v17-src/frappe/templates/base.html", line 23, in top-level template code
+    {%- block head -%}
+  File "hrms frappe/frappe-v17-src/frappe/templates/base.html", line 24, in block 'head'
+    {% include "templates/includes/head.html" %}
+    ^^^^^^^^^^^^^^^^^^^^^^^
+  File "hrms frappe/frappe-v17-src/frappe/templates/includes/head.html", line 9, in top-level template code
+    {{ include_style('website.bundle.css') }}
+    ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "hrms frappe/frappe-bench/env/lib/python3.14/site-packages/jinja2/sandbox.py", line 401, in call
+    return __context.call(__obj, *args, **kwargs)
+           ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+  File "hrms frappe/frappe-v17-src/frappe/utils/jinja_globals.py", line 137, in include_style
+    path = bundled_asset(path)
+  File "hrms frappe/frappe-v17-src/frappe/utils/jinja_globals.py", line 155, in bundled_asset
+    path = bundled_assets.get(path) or path
+           ^^^^^^^^^^^^^^^^^^
+AttributeError: 'NoneType' object has no attribute 'get'
+
+2026-12-11 12:21:16,462 ERROR render-template Context Error
+Traceback (most recent call last):
+  File "hrms frappe/frappe-v17-src/frappe/website/serve.py", line 21, in get_response
+    return renderer_instance.render()
+           ~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "hrms frappe/frappe-v17-src/frappe/website/page_renderers/not_found_page.py", line 26, in render
+    return super().render()
+           ~~~~~~~~~~~~~~^^
+  File "hrms frappe/frappe-v17-src/frappe/website/page_renderers/template_page.py", line 82, in render
+    html = self.get_html()
+  File "hrms frappe/frappe-v17-src/frappe/website/utils.py", line 592, in cache_html_decorator
+    html = func(*args, **kwargs)
+  File "hrms frappe/frappe-v17-src/frappe/website/page_renderers/template_page.py", line 99, in get_html
+    html = self.render_template()
+  File "hrms frappe/frappe-v17-src/frappe/website/page_renderers/template_page.py", line 237, in render_template
+    html = frappe.render_template(
+    	self.source if src_modified else self.context.template, self.context, safe_render=safe_render
+    )
+  File "hrms frappe/frappe-v17-src/frappe/utils/jinja.py", line 156, in render_template
+    _throw_render_error(_("Context Error"), exc=e)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "hrms frappe/frappe-v17-src/frappe/utils/jinja.py", line 179, in _throw_render_error
+    frappe.throw(msg, title=title, exc=exc)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "hrms frappe/frappe-v17-src/frappe/utils/messages.py", line 160, in throw
+    msgprint(
+    ~~~~~~~~^
+    	msg,
+     ^^^^
+    ...<7 lines>...
+    	allow_dangerous_html=allow_dangerous_html,
+     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "hrms frappe/frappe-v17-src/frappe/utils/messages.py", line 119, in msgprint
+    _raise_exception()
+    ~~~~~~~~~~~~~~~~^^
+  File "hrms frappe/frappe-v17-src/frappe/utils/messages.py", line 59, in _raise_exception
+    raise exc
+  File "hrms frappe/frappe-v17-src/frappe/utils/jinja.py", line 154, in render_template
+    return compiled_template.render(context)
+           ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "hrms frappe/frappe-bench/env/lib/python3.14/site-packages/jinja2/environment.py", line 1295, in render
+    self.environment.handle_exception()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "hrms frappe/frappe-bench/env/lib/python3.14/site-packages/jinja2/environment.py", line 942, in handle_exception
+    raise rewrite_traceback_stack(source=source)
+  File "hrms frappe/frappe-v17-src/frappe/www/404.html", line 1, in top-level template code
+    {% extends "templates/web.html" %}
+    ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "hrms frappe/frappe-v17-src/frappe/templates/web.html", line 1, in top-level template code
+    {% extends base_template_path %}
+    ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "hrms frappe/frappe-v17-src/frappe/templates/base.html", line 23, in top-level template code
+    {%- block head -%}
+  File "hrms frappe/frappe-v17-src/frappe/templates/base.html", line 24, in block 'head'
+    {% include "templates/includes/head.html" %}
+    ^^^^^^^^^^^^^^^^^^^^^^^
+  File "hrms frappe/frappe-v17-src/frappe/templates/includes/head.html", line 9, in top-level template code
+    {{ include_style('website.bundle.css') }}
+    ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "hrms frappe/frappe-bench/env/lib/python3.14/site-packages/jinja2/sandbox.py", line 401, in call
+    return __context.call(__obj, *args, **kwargs)
+           ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+  File "hrms frappe/frappe-v17-src/frappe/utils/jinja_globals.py", line 137, in include_style
+    path = bundled_asset(path)
+  File "hrms frappe/frappe-v17-src/frappe/utils/jinja_globals.py", line 155, in bundled_asset
+    path = bundled_assets.get(path) or path
+           ^^^^^^^^^^^^^^^^^^
+AttributeError: There was an error while rendering this template.
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "hrms frappe/frappe-v17-src/frappe/app.py", line 151, in application
+    response = get_response()
+  File "hrms frappe/frappe-v17-src/frappe/website/serve.py", line 24, in get_response
+    return handle_exception(e, endpoint, path, http_status_code)
+  File "hrms frappe/frappe-v17-src/frappe/permissions.py", line 1091, in wrapper
+    return fn(e, *args, **kwargs)
+  File "hrms frappe/frappe-v17-src/frappe/website/serve.py", line 45, in handle_exception
+    return ErrorPage(exception=e).render()
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "hrms frappe/frappe-v17-src/frappe/website/page_renderers/template_page.py", line 82, in render
+    html = self.get_html()
+  File "hrms frappe/frappe-v17-src/frappe/website/utils.py", line 592, in cache_html_decorator
+    html = func(*args, **kwargs)
+  File "hrms frappe/frappe-v17-src/frappe/website/page_renderers/template_page.py", line 99, in get_html
+    html = self.render_template()
+  File "hrms frappe/frappe-v17-src/frappe/website/page_renderers/template_page.py", line 237, in render_template
+    html = frappe.render_template(
+    	self.source if src_modified else self.context.template, self.context, safe_render=safe_render
+    )
+  File "hrms frappe/frappe-v17-src/frappe/utils/jinja.py", line 156, in render_template
+    _throw_render_error(_("Context Error"), exc=e)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "hrms frappe/frappe-v17-src/frappe/utils/jinja.py", line 179, in _throw_render_error
+    frappe.throw(msg, title=title, exc=exc)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "hrms frappe/frappe-v17-src/frappe/utils/messages.py", line 160, in throw
+    msgprint(
+    ~~~~~~~~^
+    	msg,
+     ^^^^
+    ...<7 lines>...
+    	allow_dangerous_html=allow_dangerous_html,
+     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "hrms frappe/frappe-v17-src/frappe/utils/messages.py", line 119, in msgprint
+    _raise_exception()
+    ~~~~~~~~~~~~~~~~^^
+  File "hrms frappe/frappe-v17-src/frappe/utils/messages.py", line 59, in _raise_exception
+    raise exc
+  File "hrms frappe/frappe-v17-src/frappe/utils/jinja.py", line 154, in render_template
+    return compiled_template.render(context)
+           ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "hrms frappe/frappe-bench/env/lib/python3.14/site-packages/jinja2/environment.py", line 1295, in render
+    self.environment.handle_exception()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "hrms frappe/frappe-bench/env/lib/python3.14/site-packages/jinja2/environment.py", line 942, in handle_exception
+    raise rewrite_traceback_stack(source=source)
+  File "hrms frappe/frappe-v17-src/frappe/www/error.html", line 1, in top-level template code
+    {% extends "templates/web.html" %}
+    ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "hrms frappe/frappe-v17-src/frappe/templates/web.html", line 1, in top-level template code
+    {% extends base_template_path %}
+    ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "hrms frappe/frappe-v17-src/frappe/templates/base.html", line 23, in top-level template code
+    {%- block head -%}
+  File "hrms frappe/frappe-v17-src/frappe/templates/base.html", line 24, in block 'head'
+    {% include "templates/includes/head.html" %}
+    ^^^^^^^^^^^^^^^^^^^^^^^
+  File "hrms frappe/frappe-v17-src/frappe/templates/includes/head.html", line 9, in top-level template code
+    {{ include_style('website.bundle.css') }}
+    ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "hrms frappe/frappe-bench/env/lib/python3.14/site-packages/jinja2/sandbox.py", line 401, in call
+    return __context.call(__obj, *args, **kwargs)
+           ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+  File "hrms frappe/frappe-v17-src/frappe/utils/jinja_globals.py", line 137, in include_style
+    path = bundled_asset(path)
+  File "hrms frappe/frappe-v17-src/frappe/utils/jinja_globals.py", line 155, in bundled_asset
+    path = bundled_assets.get(path) or path
+           ^^^^^^^^^^^^^^^^^^
+AttributeError: There was an error while rendering this template.
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "hrms frappe/frappe-v17-src/frappe/utils/jinja.py", line 154, in render_template
+    return compiled_template.render(context)
+           ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "hrms frappe/frappe-bench/env/lib/python3.14/site-packages/jinja2/environment.py", line 1295, in render
+    self.environment.handle_exception()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "hrms frappe/frappe-bench/env/lib/python3.14/site-packages/jinja2/environment.py", line 942, in handle_exception
+    raise rewrite_traceback_stack(source=source)
+  File "hrms frappe/frappe-v17-src/frappe/www/error.html", line 1, in top-level template code
+    {% extends "templates/web.html" %}
+    ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "hrms frappe/frappe-v17-src/frappe/templates/web.html", line 1, in top-level template code
+    {% extends base_template_path %}
+    ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "hrms frappe/frappe-v17-src/frappe/templates/base.html", line 23, in top-level template code
+    {%- block head -%}
+  File "hrms frappe/frappe-v17-src/frappe/templates/base.html", line 24, in block 'head'
+    {% include "templates/includes/head.html" %}
+    ^^^^^^^^^^^^^^^^^^^^^^^
+  File "hrms frappe/frappe-v17-src/frappe/templates/includes/head.html", line 9, in top-level template code
+    {{ include_style('website.bundle.css') }}
+    ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "hrms frappe/frappe-bench/env/lib/python3.14/site-packages/jinja2/sandbox.py", line 401, in call
+    return __context.call(__obj, *args, **kwargs)
+           ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+  File "hrms frappe/frappe-v17-src/frappe/utils/jinja_globals.py", line 137, in include_style
+    path = bundled_asset(path)
+  File "hrms frappe/frappe-v17-src/frappe/utils/jinja_globals.py", line 155, in bundled_asset
+    path = bundled_assets.get(path) or path
+           ^^^^^^^^^^^^^^^^^^
+AttributeError: 'NoneType' object has no attribute 'get'
+

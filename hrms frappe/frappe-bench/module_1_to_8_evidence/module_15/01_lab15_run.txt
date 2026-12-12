@@ -1,0 +1,37 @@
+--- QUEUE.PY (lines 180-215) ---
+180: 		"""select
+181: 			name, sender
+182: 		from
+183: 			`tabEmail Queue`
+184: 		where
+185: 			(status='Not Sent' or status='Partially Sent') and
+186: 			(send_after is null or send_after < %(now)s) and
+187: 			(creation < %(undo_window)s)
+188: 		order
+189: 			by priority desc, retry asc, creation asc
+190: 		limit %(batch_size)s""",
+191: 		{"now": now_datetime(), "undo_window": undo_window, "batch_size": batch_size},
+192: 		as_dict=True,
+193: 	)
+194: 
+195: 
+196: def retry_sending_emails():
+197: 	from frappe.email.doctype.email_queue.email_queue import get_email_retry_limit
+198: 
+199: 	emails_in_sending = frappe.get_all(
+200: 		"Email Queue", filters={"status": "Sending"}, fields=["name", "modified"]
+201: 	)
+202: 	for e in emails_in_sending:
+203: 		if now_datetime() - e["modified"] > timedelta(minutes=15):
+204: 			update_fields = {}
+205: 			email_queue = frappe.get_doc("Email Queue", e["name"])
+206: 			sent_to_atleast_one_recipient = any(
+207: 				rec.recipient for rec in email_queue.recipients if rec.is_mail_sent()
+208: 			)
+209: 			if email_queue.retry < get_email_retry_limit():
+210: 				update_fields.update(
+211: 					{
+212: 						"status": "Partially Sent" if sent_to_atleast_one_recipient else "Not Sent",
+213: 						"retry": email_queue.retry + 1,
+214: 					}
+215: 				)

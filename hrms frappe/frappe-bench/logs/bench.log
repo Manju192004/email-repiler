@@ -1,0 +1,209 @@
+2026-12-11 04:47:12,551 DEBUG cd frappe-bench && uv venv env --seed --python python3
+2026-12-11 04:48:03,889 WARNING cd frappe-bench && uv venv env --seed --python python3 executed with exit code 2
+2026-12-11 04:48:04,894 ERROR There was a problem while creating frappe-bench
+2026-12-11 04:48:31,261 WARNING /home/codespace/frappe-bench-env/bin/bench init --frappe-path /workspaces/email-repiler/hrms frappe/frappe-v17-src --dev frappe-bench executed with exit code 1
+2026-12-11 05:37:07,579 INFO /home/codespace/frappe-bench-env/bin/bench get-app frappe ../frappe-v17-src
+2026-12-11 05:37:07,587 LOG Getting frappe
+2026-12-11 05:37:07,587 DEBUG cd ./apps && git clone ../frappe-v17-src --branch develop --depth 1 --origin upstream
+2026-12-11 05:37:07,591 WARNING cd ./apps && git clone ../frappe-v17-src --branch develop --depth 1 --origin upstream executed with exit code 128
+2026-12-11 05:37:07,591 WARNING /home/codespace/frappe-bench-env/bin/bench get-app frappe ../frappe-v17-src executed with exit code 1
+2026-12-11 05:39:59,729 INFO /home/codespace/frappe-bench-env/bin/bench setup requirements
+2026-12-11 05:39:59,739 DEBUG uv pip install --quiet --upgrade pip --python /workspaces/email-repiler/hrms frappe/frappe-bench/env/bin/python
+2026-12-11 05:39:59,753 WARNING uv pip install --quiet --upgrade pip --python /workspaces/email-repiler/hrms frappe/frappe-bench/env/bin/python executed with exit code 2
+2026-12-11 05:39:59,754 WARNING /home/codespace/frappe-bench-env/bin/bench setup requirements executed with exit code 1
+2026-12-11 05:40:22,948 INFO /home/codespace/frappe-bench-env/bin/bench setup requirements
+2026-12-11 05:40:22,954 DEBUG uv pip install --quiet --upgrade pip --python /workspaces/email-repiler/hrms frappe/frappe-bench/env/bin/python
+2026-12-11 05:40:22,965 WARNING uv pip install --quiet --upgrade pip --python /workspaces/email-repiler/hrms frappe/frappe-bench/env/bin/python executed with exit code 2
+2026-12-11 05:40:22,965 WARNING /home/codespace/frappe-bench-env/bin/bench setup requirements executed with exit code 1
+2026-12-11 05:44:34,567 INFO /home/codespace/frappe-bench-env/bin/bench setup requirements
+2026-12-11 05:44:34,573 DEBUG uv pip install --quiet --upgrade pip --python /workspaces/email-repiler/hrms frappe/frappe-bench/env/bin/python
+2026-12-11 05:44:34,586 WARNING uv pip install --quiet --upgrade pip --python /workspaces/email-repiler/hrms frappe/frappe-bench/env/bin/python executed with exit code 2
+2026-12-11 05:44:34,587 WARNING /home/codespace/frappe-bench-env/bin/bench setup requirements executed with exit code 1
+2026-12-11 05:44:46,242 INFO /home/codespace/frappe-bench-env/bin/bench new-site site1.local
+2026-12-11 05:49:24,830 INFO /home/codespace/frappe-bench-env/bin/bench new-site site1.local
+2026-12-11 05:56:19,806 INFO /home/codespace/frappe-bench-env/bin/bench new-site site1.local
+2026-12-11 05:57:25,425 INFO /home/codespace/frappe-bench-env/bin/bench --site site1.local list-apps
+2026-12-11 05:59:57,018 INFO /home/codespace/frappe-bench-env/bin/bench --site site1.local list-apps
+2026-12-11 06:00:35,464 INFO /home/codespace/frappe-bench-env/bin/bench --site site1.local reinstall
+2026-12-11 06:04:10,844 INFO /home/codespace/frappe-bench-env/bin/bench --site site1.local reinstall
+2026-12-11 06:07:35,942 INFO /home/codespace/frappe-bench-env/bin/bench --site site1.local show-config
+2026-12-11 06:13:21,003 INFO /home/codespace/frappe-bench-env/bin/bench --site site1.local reinstall
+2026-12-11 06:14:20,118 INFO /home/codespace/frappe-bench-env/bin/bench --site site1.local reinstall
+2026-12-11 06:15:23,064 INFO /home/codespace/frappe-bench-env/bin/bench --site site1.local reinstall
+2026-12-11 06:18:52,345 INFO /home/codespace/frappe-bench-env/bin/bench --site site1.local reinstall
+2026-12-11 06:20:31,737 INFO /home/codespace/frappe-bench-env/bin/bench --site site1.local install-app hrms
+2026-12-11 06:21:00,038 INFO /home/codespace/frappe-bench-env/bin/bench get-app --branch develop https://github.com/frappe/erpnext
+2026-12-11 06:21:00,057 LOG Getting erpnext
+2026-12-11 06:21:00,057 DEBUG cd ./apps && git clone https://github.com/frappe/erpnext --branch develop --depth 1 --origin upstream
+2026-12-11 06:21:06,754 LOG Installing erpnext
+2026-12-11 06:21:06,754 DEBUG cd /workspaces/email-repiler/hrms frappe/frappe-bench && uv pip install --quiet -e /workspaces/email-repiler/hrms frappe/frappe-bench/apps/erpnext  --python /workspaces/email-repiler/hrms frappe/frappe-bench/env/bin/python
+2026-12-11 06:21:07,036 WARNING cd /workspaces/email-repiler/hrms frappe/frappe-bench && uv pip install --quiet -e /workspaces/email-repiler/hrms frappe/frappe-bench/apps/erpnext  --python /workspaces/email-repiler/hrms frappe/frappe-bench/env/bin/python executed with exit code 2
+2026-12-11 06:21:07,036 WARNING /home/codespace/frappe-bench-env/bin/bench get-app --branch develop https://github.com/frappe/erpnext executed with exit code 167
+2026-12-11 06:22:49,746 INFO /home/codespace/frappe-bench-env/bin/bench --site site1.local install-app hrms
+2026-12-11 06:23:34,515 INFO /home/codespace/frappe-bench-env/bin/bench --site site1.local install-app hrms
+2026-12-11 06:26:08,716 INFO /home/codespace/frappe-bench-env/bin/bench start
+2026-12-11 06:26:35,844 INFO /home/codespace/frappe-bench-env/bin/bench setup procfile
+2026-12-11 06:26:53,593 INFO /home/codespace/frappe-bench-env/bin/bench start
+2026-12-11 06:27:25,887 INFO /home/codespace/frappe-bench-env/bin/bench setup redis
+2026-12-11 06:27:25,907 WARNING /home/codespace/frappe-bench-env/bin/bench setup redis executed with exit code 1
+2026-12-11 06:28:24,396 INFO /home/codespace/frappe-bench-env/bin/bench setup redis
+2026-12-11 06:28:48,516 INFO /home/codespace/frappe-bench-env/bin/bench start
+2026-12-11 06:29:50,760 INFO /home/codespace/frappe-bench-env/bin/bench start
+2026-12-11 06:30:48,796 INFO /home/codespace/frappe-bench-env/bin/bench start
+2026-12-11 06:31:27,438 INFO /home/codespace/frappe-bench-env/bin/bench start
+2026-12-11 06:31:28,287 INFO /home/codespace/frappe-bench-env/bin/bench worker
+2026-12-11 06:31:28,630 INFO /home/codespace/frappe-bench-env/bin/bench socketio
+2026-12-11 06:31:28,725 INFO /home/codespace/frappe-bench-env/bin/bench serve
+2026-12-11 06:31:28,754 INFO /home/codespace/frappe-bench-env/bin/bench watch
+2026-12-11 06:31:28,782 INFO /home/codespace/frappe-bench-env/bin/bench schedule
+2026-12-11 06:32:03,460 INFO /home/codespace/frappe-bench-env/bin/bench start
+2026-12-11 06:32:04,319 INFO /home/codespace/frappe-bench-env/bin/bench worker
+2026-12-11 06:32:04,588 INFO /home/codespace/frappe-bench-env/bin/bench watch
+2026-12-11 06:32:04,625 INFO /home/codespace/frappe-bench-env/bin/bench socketio
+2026-12-11 06:32:04,641 INFO /home/codespace/frappe-bench-env/bin/bench serve
+2026-12-11 06:32:04,652 INFO /home/codespace/frappe-bench-env/bin/bench schedule
+2026-12-11 06:39:21,918 INFO /home/codespace/frappe-bench-env/bin/bench start
+2026-12-11 06:39:22,994 INFO /home/codespace/frappe-bench-env/bin/bench serve
+2026-12-11 06:39:23,114 INFO /home/codespace/frappe-bench-env/bin/bench socketio
+2026-12-11 06:40:49,938 INFO /home/codespace/frappe-bench-env/bin/bench socketio
+2026-12-11 06:42:26,714 INFO /home/codespace/frappe-bench-env/bin/bench socketio
+2026-12-11 06:47:07,547 INFO /home/codespace/frappe-bench-env/bin/bench start
+2026-12-11 06:47:08,582 INFO /home/codespace/frappe-bench-env/bin/bench socketio
+2026-12-11 06:47:08,674 INFO /home/codespace/frappe-bench-env/bin/bench serve
+2026-12-11 06:47:08,759 INFO /home/codespace/frappe-bench-env/bin/bench watch
+2026-12-11 06:47:08,806 INFO /home/codespace/frappe-bench-env/bin/bench worker
+2026-12-11 06:47:08,851 INFO /home/codespace/frappe-bench-env/bin/bench schedule
+2026-12-11 06:50:23,543 INFO /home/codespace/frappe-bench-env/bin/bench watch
+2026-12-11 06:50:50,353 INFO /home/codespace/frappe-bench-env/bin/bench build
+2026-12-11 06:50:51,912 INFO /home/codespace/frappe-bench-env/bin/bench clear-website-cache
+2026-12-11 06:51:02,537 INFO /home/codespace/frappe-bench-env/bin/bench start
+2026-12-11 06:51:03,487 INFO /home/codespace/frappe-bench-env/bin/bench worker
+2026-12-11 06:51:03,511 INFO /home/codespace/frappe-bench-env/bin/bench serve
+2026-12-11 06:51:03,523 INFO /home/codespace/frappe-bench-env/bin/bench schedule
+2026-12-11 06:51:03,536 INFO /home/codespace/frappe-bench-env/bin/bench socketio
+2026-12-11 09:52:32,456 INFO /home/codespace/frappe-bench-env/bin/bench --site site1.local show-config
+2026-12-11 09:55:17,798 INFO /home/codespace/frappe-bench-env/bin/bench --site site1.local show-config
+2026-12-11 09:55:18,535 INFO /home/codespace/frappe-bench-env/bin/bench --site site1.local mariadb -e SHOW TABLES LIKE 'tabJob%';
+2026-12-11 09:55:20,461 INFO /home/codespace/frappe-bench-env/bin/bench --site site1.local console
+2026-12-11 09:56:45,594 INFO /home/codespace/frappe-bench-env/bin/bench --site site1.local mariadb -e SHOW TABLES LIKE 'tabJob%';
+2026-12-11 09:56:46,525 INFO /home/codespace/frappe-bench-env/bin/bench --site site1.local console
+2026-12-11 10:27:50,194 INFO /home/codespace/frappe-bench-env/bin/bench --site site1.local show-config
+2026-12-11 10:27:51,247 INFO /home/codespace/frappe-bench-env/bin/bench --site site1.local mariadb -e SHOW TABLES LIKE 'tabJob%';
+2026-12-11 10:29:26,701 INFO /home/codespace/frappe-bench-env/bin/bench --site site1.local show-config
+2026-12-11 10:29:27,634 INFO /home/codespace/frappe-bench-env/bin/bench --site site1.local mariadb -e SHOW TABLES LIKE 'tabJob%';
+2026-12-11 10:29:28,305 INFO /home/codespace/frappe-bench-env/bin/bench --site site1.local console
+2026-12-11 10:32:54,221 INFO /home/codespace/frappe-bench-env/bin/bench --site site1.local show-config
+2026-12-11 10:32:55,160 INFO /home/codespace/frappe-bench-env/bin/bench --site site1.local mariadb -e SHOW TABLES LIKE 'tabJob%';
+2026-12-11 10:32:55,870 INFO /home/codespace/frappe-bench-env/bin/bench --site site1.local console
+2026-12-11 10:33:05,580 INFO /home/codespace/frappe-bench-env/bin/bench --site site1.local show-config
+2026-12-11 10:33:06,255 INFO /home/codespace/frappe-bench-env/bin/bench --site site1.local mariadb -e SHOW TABLES LIKE 'tabJob%';
+2026-12-11 10:33:06,914 INFO /home/codespace/frappe-bench-env/bin/bench --site site1.local console
+2026-12-11 10:33:46,757 INFO /home/codespace/frappe-bench-env/bin/bench --site site1.local show-config
+2026-12-11 10:33:47,410 INFO /home/codespace/frappe-bench-env/bin/bench --site site1.local mariadb -e SHOW TABLES LIKE 'tabJob%';
+2026-12-11 10:33:48,052 INFO /home/codespace/frappe-bench-env/bin/bench --site site1.local console
+2026-12-11 10:34:56,181 INFO /home/codespace/frappe-bench-env/bin/bench start
+2026-12-11 10:37:18,537 INFO /home/codespace/frappe-bench-env/bin/bench start
+2026-12-11 10:40:00,264 INFO /home/codespace/frappe-bench-env/bin/bench serve --port 8000
+2026-12-11 10:46:06,633 INFO /home/codespace/frappe-bench-env/bin/bench --version
+2026-12-11 10:46:22,388 INFO /home/codespace/frappe-bench-env/bin/bench --site site1.local show-config
+2026-12-11 10:51:57,342 INFO /home/codespace/frappe-bench-env/bin/bench --site site1.local mariadb -e SELECT name, creation, status FROM `tabJob Applicant` ORDER BY creation DESC LIMIT 3;
+2026-12-11 10:53:43,074 INFO /home/codespace/frappe-bench-env/bin/bench --site site1.local mariadb -e SELECT COUNT(*) AS total_applicants FROM `tabJob Applicant`;
+2026-12-11 10:53:43,729 INFO /home/codespace/frappe-bench-env/bin/bench --site site1.local console
+2026-12-11 10:53:45,350 INFO /home/codespace/frappe-bench-env/bin/bench --site site1.local mariadb -e SELECT name, creation, status FROM `tabJob Applicant` ORDER BY creation DESC LIMIT 3;
+2026-12-11 10:54:25,651 INFO /home/codespace/frappe-bench-env/bin/bench --site site1.local execute frappe.client.insert --args [{"doctype":"Job Applicant","applicant_name":"Lab06 Test Applicant","email_id":"lab06.test@example.com","status":"Open"}]
+2026-12-11 10:54:29,288 INFO /home/codespace/frappe-bench-env/bin/bench --site site1.local mariadb -e SELECT name, creation, status FROM `tabJob Applicant` ORDER BY creation DESC LIMIT 3;
+2026-12-11 10:54:39,864 INFO /home/codespace/frappe-bench-env/bin/bench --site site1.local console
+2026-12-11 10:54:42,456 INFO /home/codespace/frappe-bench-env/bin/bench --site site1.local mariadb -e SELECT name, creation, method FROM `tabError Log` ORDER BY creation DESC LIMIT 5;
+2026-12-11 10:58:49,665 INFO /home/codespace/frappe-bench-env/bin/bench --site site1.local mariadb -e DESCRIBE `tabJob Applicant`;
+2026-12-11 10:59:22,073 INFO /home/codespace/frappe-bench-env/bin/bench --site site1.local execute frappe.client.get_value --kwargs {"doctype":"DocField","filters":{"parent":"Job Applicant","fieldname":"status"},"fieldname":"options"}
+2026-12-11 11:19:35,165 INFO /home/codespace/frappe-bench-env/bin/bench --site site1.local console
+2026-12-11 11:21:11,521 INFO /home/codespace/frappe-bench-env/bin/bench --site site1.local console
+2026-12-11 11:22:18,710 INFO /home/codespace/frappe-bench-env/bin/bench --site site1.local console
+2026-12-11 11:22:59,906 INFO /home/codespace/frappe-bench-env/bin/bench --site site1.local serve --port 8000
+2026-12-11 11:24:16,581 INFO /home/codespace/frappe-bench-env/bin/bench build --app frappe
+2026-12-11 11:24:23,331 INFO /home/codespace/frappe-bench-env/bin/bench --site site1.local clear-cache
+2026-12-11 11:24:39,857 INFO /home/codespace/frappe-bench-env/bin/bench --site site1.local console
+2026-12-11 11:25:31,705 INFO /home/codespace/frappe-bench-env/bin/bench --site site1.local console
+2026-12-11 11:26:28,413 INFO /home/codespace/frappe-bench-env/bin/bench --site site1.local serve --port 8000
+2026-12-11 11:27:24,333 INFO /home/codespace/frappe-bench-env/bin/bench --site site1.local list-apps
+2026-12-11 11:28:07,091 INFO /home/codespace/frappe-bench-env/bin/bench use site1.local
+2026-12-11 11:28:16,406 INFO /home/codespace/frappe-bench-env/bin/bench --site site1.local console
+2026-12-11 11:29:10,926 INFO /home/codespace/frappe-bench-env/bin/bench --site site1.local console
+2026-12-11 11:39:08,584 INFO /home/codespace/frappe-bench-env/bin/bench --site site1.local serve --port 8000
+2026-12-11 11:42:16,650 INFO /home/codespace/frappe-bench-env/bin/bench --site site1.local console
+2026-12-11 11:43:47,640 INFO /home/codespace/frappe-bench-env/bin/bench --site site1.local serve --port 8000
+2026-12-11 11:43:51,733 INFO /home/codespace/frappe-bench-env/bin/bench --site site1.local console
+2026-12-11 11:44:42,742 INFO /home/codespace/frappe-bench-env/bin/bench --site site1.local console
+2026-12-11 11:45:31,859 INFO /home/codespace/frappe-bench-env/bin/bench --site site1.local serve --port 8000
+2026-12-11 11:48:05,766 INFO /home/codespace/frappe-bench-env/bin/bench --site site1.local console -c import frappe; print(frappe.get_installed_apps()); print(frappe.db.exists('DocType', 'Job Applicant'), frappe.db.exists('DocType', 'Job Offer'))
+2026-12-11 11:48:22,532 INFO /home/codespace/frappe-bench-env/bin/bench --site site1.local console -c import frappe; print(frappe.get_installed_apps()); print(frappe.db.exists('DocType', 'Job Applicant'), frappe.db.exists('DocType', 'Job Offer'))
+2026-12-11 11:51:32,662 INFO /home/codespace/frappe-bench-env/bin/bench --site site1.local execute frappe.utils.bench_helper.main --args ()
+2026-12-11 11:51:33,401 INFO /home/codespace/frappe-bench-env/bin/bench --site site1.local console
+2026-12-11 11:51:44,165 INFO /home/codespace/frappe-bench-env/bin/bench --site site1.local console
+2026-12-11 11:52:22,911 INFO /home/codespace/frappe-bench-env/bin/bench --site site1.local console
+2026-12-11 11:53:34,006 INFO /home/codespace/frappe-bench-env/bin/bench --site site1.local serve --port 8000
+2026-12-11 11:59:11,797 INFO /home/codespace/frappe-bench-env/bin/bench --site site1.local serve --port 8000
+2026-12-11 11:59:41,043 INFO /home/codespace/frappe-bench-env/bin/bench --site site1.local serve --port 8000
+2026-12-11 12:02:27,806 INFO /home/codespace/frappe-bench-env/bin/bench --site site1.local serve --port 8000
+2026-12-11 12:03:42,435 INFO /home/codespace/frappe-bench-env/bin/bench --site site1.local serve --port 8000
+2026-12-11 12:12:26,537 INFO /home/codespace/frappe-bench-env/bin/bench --site site1.local serve --port 8002
+2026-12-11 12:14:02,122 INFO /home/codespace/frappe-bench-env/bin/bench --site site1.local serve --port 8003
+2026-12-11 12:15:20,703 INFO /home/codespace/frappe-bench-env/bin/bench --site site1.local serve --port 8003
+2026-12-11 12:16:11,189 INFO /home/codespace/frappe-bench-env/bin/bench --site site1.local serve --port 8003
+2026-12-11 12:17:11,669 INFO /home/codespace/frappe-bench-env/bin/bench --site site1.local serve --port 8003
+2026-12-11 12:19:37,977 INFO /home/codespace/frappe-bench-env/bin/bench build --app frappe --app hrms
+2026-12-11 12:19:39,910 INFO /home/codespace/frappe-bench-env/bin/bench --site site1.local clear-cache
+2026-12-11 12:19:41,419 INFO /home/codespace/frappe-bench-env/bin/bench --site site1.local serve --port 8003
+2026-12-11 12:21:03,080 INFO /home/codespace/frappe-bench-env/bin/bench build --app frappe --app hrms
+2026-12-11 12:21:04,907 INFO /home/codespace/frappe-bench-env/bin/bench --site site1.local clear-cache
+2026-12-11 12:21:06,217 INFO /home/codespace/frappe-bench-env/bin/bench --site site1.local serve --port 8003
+2026-12-11 12:22:39,364 INFO /home/codespace/frappe-bench-env/bin/bench build --app frappe --app hrms
+2026-12-11 12:22:46,352 INFO /home/codespace/frappe-bench-env/bin/bench --site site1.local clear-cache
+2026-12-11 12:22:48,084 INFO /home/codespace/frappe-bench-env/bin/bench --site site1.local serve --port 8003
+2026-12-11 12:24:09,468 INFO /home/codespace/frappe-bench-env/bin/bench --site site1.local set-user-password testuser@example.com MyStrongPassword@123
+2026-12-11 12:24:36,364 INFO /home/codespace/frappe-bench-env/bin/bench --site site1.local set-password testuser@example.com MyStrongPassword@123
+2026-12-11 12:26:11,272 INFO /home/codespace/frappe-bench-env/bin/bench --site site1.local serve --port 8003
+2026-12-11 12:28:47,275 INFO /home/codespace/frappe-bench-env/bin/bench --site site1.local serve --port 8003
+2026-12-11 12:29:47,258 INFO /home/codespace/frappe-bench-env/bin/bench --site site1.local serve --port 8003
+2026-12-11 12:37:23,191 INFO /home/codespace/frappe-bench-env/bin/bench --site site1.local serve --port 8003
+2026-12-11 12:37:29,259 INFO /home/codespace/frappe-bench-env/bin/bench --site site1.local mariadb -e SELECT name, applicant_name, status, source FROM `tabJob Applicant` ORDER BY creation DESC LIMIT 3;
+2026-12-11 12:41:32,720 INFO /home/codespace/frappe-bench-env/bin/bench --site site1.local mariadb -e SELECT name, status, scheduled_on, reminded FROM `tabInterview` ORDER BY creation DESC LIMIT 2;
+2026-12-11 12:41:35,553 INFO /home/codespace/frappe-bench-env/bin/bench --site site1.local mariadb -e SELECT name, status, retry FROM `tabEmail Queue` ORDER BY creation DESC LIMIT 3;
+2026-12-11 12:42:15,790 INFO /home/codespace/frappe-bench-env/bin/bench --site site1.local mariadb -e SELECT name, status, scheduled_on, reminded FROM `tabInterview` ORDER BY creation DESC LIMIT 2;
+2026-12-11 12:42:18,258 INFO /home/codespace/frappe-bench-env/bin/bench --site site1.local mariadb -e SELECT name, status, retry FROM `tabEmail Queue` ORDER BY creation DESC LIMIT 3;
+2026-12-11 12:49:28,500 INFO /home/codespace/frappe-bench-env/bin/bench --site site1.local mariadb -e SELECT name, status, job_applicant FROM `tabJob Offer` ORDER BY creation DESC LIMIT 2;
+2026-12-11 12:49:30,154 INFO /home/codespace/frappe-bench-env/bin/bench --site site1.local console
+2026-12-11 12:50:36,263 INFO /home/codespace/frappe-bench-env/bin/bench --site site1.local mariadb -e SELECT name, status, job_applicant FROM `tabJob Offer` ORDER BY creation DESC LIMIT 2;
+2026-12-11 12:50:45,357 INFO /home/codespace/frappe-bench-env/bin/bench --site site1.local console
+2026-12-11 12:51:35,168 INFO /home/codespace/frappe-bench-env/bin/bench --site site1.local mariadb -e SELECT name, status, job_applicant FROM `tabJob Offer` ORDER BY creation DESC LIMIT 2;
+2026-12-11 12:52:08,357 INFO /home/codespace/frappe-bench-env/bin/bench --site site1.local mariadb -e SELECT name, status, job_applicant FROM `tabJob Offer` ORDER BY creation DESC LIMIT 2;
+2026-12-11 12:52:17,984 INFO /home/codespace/frappe-bench-env/bin/bench --site site1.local console
+2026-12-11 12:53:17,882 INFO /home/codespace/frappe-bench-env/bin/bench --site site1.local mariadb -e SELECT name, status, job_applicant FROM `tabJob Offer` ORDER BY creation DESC LIMIT 2;
+2026-12-11 12:53:18,478 INFO /home/codespace/frappe-bench-env/bin/bench --site site1.local mariadb -e SELECT name, job_offer FROM `tabEmployee` ORDER BY creation DESC LIMIT 2; SELECT name, job_offer, status FROM `tabEmployee Onboarding` ORDER BY creation DESC LIMIT 2;
+2026-12-11 12:54:02,327 INFO /home/codespace/frappe-bench-env/bin/bench --site site1.local mariadb -e SELECT name, status, job_applicant FROM `tabJob Offer` ORDER BY creation DESC LIMIT 2;
+2026-12-11 12:54:03,355 INFO /home/codespace/frappe-bench-env/bin/bench --site site1.local mariadb -e SELECT name, job_offer FROM `tabEmployee` ORDER BY creation DESC LIMIT 2; SELECT name, job_offer FROM `tabEmployee Onboarding` ORDER BY creation DESC LIMIT 2;
+2026-12-11 12:54:38,777 INFO /home/codespace/frappe-bench-env/bin/bench --site site1.local mariadb -e SELECT name, status, job_applicant FROM `tabJob Offer` ORDER BY creation DESC LIMIT 2;
+2026-12-11 12:54:39,444 INFO /home/codespace/frappe-bench-env/bin/bench --site site1.local mariadb -e SELECT name, job_offer FROM `tabEmployee` ORDER BY creation DESC LIMIT 2; SELECT name, job_offer FROM `tabEmployee Onboarding` ORDER BY creation DESC LIMIT 2;
+2026-12-11 12:56:45,505 INFO /home/codespace/frappe-bench-env/bin/bench --site site1.local mariadb -e SELECT name, interview, interviewer, average_rating, result FROM `tabInterview Feedback` ORDER BY creation DESC LIMIT 3;
+2026-12-11 12:56:46,423 INFO /home/codespace/frappe-bench-env/bin/bench --site site1.local mariadb
+2026-12-11 12:57:15,150 INFO /home/codespace/frappe-bench-env/bin/bench --site site1.local mariadb -e SELECT name, interview, interviewer, average_rating, result FROM `tabInterview Feedback` ORDER BY creation DESC LIMIT 3;
+2026-12-11 12:57:16,155 INFO /home/codespace/frappe-bench-env/bin/bench --site site1.local mariadb
+2026-12-11 13:03:21,840 INFO /home/codespace/frappe-bench-env/bin/bench --site site1.local mariadb -e SELECT name, employee, job_offer FROM `tabEmployee Onboarding` ORDER BY creation DESC LIMIT 3;
+2026-12-11 13:03:22,608 INFO /home/codespace/frappe-bench-env/bin/bench --site site1.local mariadb -e SELECT parent, activity_type, status, owner FROM `tabEmployee Boarding Activity` ORDER BY creation DESC LIMIT 8;
+2026-12-11 13:04:18,934 INFO /home/codespace/frappe-bench-env/bin/bench --site site1.local mariadb -e SELECT name, employee, job_offer FROM `tabEmployee Onboarding` ORDER BY creation DESC LIMIT 3;
+2026-12-12 05:22:15,974 INFO /home/codespace/frappe-bench-env/bin/bench --site site1.local version
+2026-12-12 05:22:22,236 INFO /home/codespace/frappe-bench-env/bin/bench --site site1.local serve --port 8000
+2026-12-12 05:22:39,701 INFO /home/codespace/frappe-bench-env/bin/bench --site site1.local execute frappe.get_all --args ["User", {"fields": ["name","email","enabled","user_type"]}, ]
+2026-12-12 05:22:45,459 INFO /home/codespace/frappe-bench-env/bin/bench --site site1.local mariadb -e SELECT name,email,enabled,user_type FROM tabUser ORDER BY creation LIMIT 30;
+2026-12-12 05:22:49,158 INFO /home/codespace/frappe-bench-env/bin/bench --site site1.local set-password Administrator --password admin123
+2026-12-12 05:22:52,158 INFO /home/codespace/frappe-bench-env/bin/bench --site site1.local set-password Administrator admin123
+2026-12-12 05:23:49,239 INFO /home/codespace/frappe-bench-env/bin/bench --site site1.local mariadb -e SELECT name, home_page, role_home_page, landing_page_is_private FROM tabWebsite Settings; SELECT name, value FROM tabSingles WHERE doctype='System Settings' AND field IN ('disable_user_pass_login','allow_login_using_mobile_number','allow_login_using_user_name');
+2026-12-12 05:23:54,113 INFO /home/codespace/frappe-bench-env/bin/bench --site site1.local mariadb -e SELECT name, home_page FROM `tabWebsite Settings`; SELECT name, value FROM tabSingles WHERE doctype='System Settings' AND field IN ('disable_user_pass_login','allow_login_using_mobile_number','allow_login_using_user_name');
+2026-12-12 05:25:22,084 INFO /home/codespace/frappe-bench-env/bin/bench --site site1.local set-password testuser@example.com test123
+2026-12-12 05:27:24,837 INFO /home/codespace/frappe-bench-env/bin/bench build --app frappe
+2026-12-12 05:27:57,804 INFO /home/codespace/frappe-bench-env/bin/bench build --app frappe
+2026-12-12 05:31:45,542 INFO /home/codespace/frappe-bench-env/bin/bench --site site1.local set-password --help
+2026-12-12 05:31:50,026 INFO /home/codespace/frappe-bench-env/bin/bench --site site1.local set-password Administrator Admin --logout-all-sessions
+2026-12-12 05:35:22,297 INFO /home/codespace/frappe-bench-env/bin/bench --site site1.local execute frappe.get_installed_apps
+2026-12-12 05:42:25,638 INFO /home/codespace/frappe-bench-env/bin/bench --site site1.local clear-cache
+2026-12-12 05:47:30,290 INFO /home/codespace/frappe-bench-env/bin/bench --site site1.local clear-cache

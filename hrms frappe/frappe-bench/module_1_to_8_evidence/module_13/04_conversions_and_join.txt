@@ -1,0 +1,7 @@
+EMP_INSERT_NOTE: MandatoryError [Employee, HR-EMP-00001]: gender, date_of_birth, date_of_joining
+OB_INSERT_NOTE: MandatoryError [Employee Onboarding, HR-EMP-ONB-2026-00001]: date_of_joining, boarding_begins_on
+OFFER_STATE: HR-OFF-2026-00001 | status: Accepted | docstatus: 1
+EMPLOYEE_RESULT: HR-EMP-00001
+ONBOARDING_RESULT: HR-EMP-ONB-2026-00001
+name	status	job_applicant
+HR-OFF-2026-00001	Accepted	lab10.applicant@example.com-1

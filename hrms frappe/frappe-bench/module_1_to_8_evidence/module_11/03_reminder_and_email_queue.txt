@@ -1,0 +1,2 @@
+Reminder call result: None
+Interview after reminder: None | status: None | reminded: None

@@ -1,0 +1,4 @@
+Closed -> status: Closed publish: 0
+After Close HTTP Code: 404
+Re-opened -> status: Open publish: 1
+After Re-open HTTP Code: 404

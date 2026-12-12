@@ -1,0 +1,36 @@
+nohup: ignoring input
+10:37:18 system        | redis_cache.1 started (pid=41994)
+10:37:18 system        | schedule.1 started (pid=41996)
+10:37:18 system        | worker.1 started (pid=41997)
+10:37:18 redis_cache.1 | 41995:C 11 Dec 2026 10:37:18.829 # oO0OoO0OoO0Oo Redis is starting oO0OoO0OoO0Oo
+10:37:18 redis_cache.1 | 41995:C 11 Dec 2026 10:37:18.830 # Redis version=7.0.15, bits=64, commit=00000000, modified=0, pid=41995, just started
+10:37:18 redis_cache.1 | 41995:C 11 Dec 2026 10:37:18.831 # Configuration loaded
+10:37:18 redis_cache.1 | 41995:M 11 Dec 2026 10:37:18.831 * monotonic clock: POSIX clock_gettime
+10:37:18 redis_cache.1 | 41995:M 11 Dec 2026 10:37:18.833 * Running mode=standalone, port=13311.
+10:37:18 redis_cache.1 | 41995:M 11 Dec 2026 10:37:18.833 # Server initialized
+10:37:18 redis_cache.1 | 41995:M 11 Dec 2026 10:37:18.834 # WARNING Memory overcommit must be enabled! Without it, a background save or replication may fail under low memory condition. Being disabled, it can can also cause failures without low memory condition, see https://github.com/jemalloc/jemalloc/issues/1328. To fix this issue add 'vm.overcommit_memory = 1' to /etc/sysctl.conf and then reboot or run the command 'sysctl vm.overcommit_memory=1' for this to take effect.
+10:37:18 redis_cache.1 | 41995:M 11 Dec 2026 10:37:18.836 * Ready to accept connections
+10:37:18 system        | redis_queue.1 started (pid=42003)
+10:37:18 system        | socketio.1 started (pid=42012)
+10:37:18 system        | web.1 started (pid=42004)
+10:37:18 redis_queue.1 | 42009:C 11 Dec 2026 10:37:18.860 # oO0OoO0OoO0Oo Redis is starting oO0OoO0OoO0Oo
+10:37:18 redis_queue.1 | 42009:C 11 Dec 2026 10:37:18.862 # Redis version=7.0.15, bits=64, commit=00000000, modified=0, pid=42009, just started
+10:37:18 redis_queue.1 | 42009:C 11 Dec 2026 10:37:18.862 # Configuration loaded
+10:37:18 redis_queue.1 | 42009:M 11 Dec 2026 10:37:18.863 * monotonic clock: POSIX clock_gettime
+10:37:18 redis_queue.1 | 42009:M 11 Dec 2026 10:37:18.863 # Warning: Could not create server TCP listening socket 127.0.0.1:11311: bind: Address already in use
+10:37:18 redis_queue.1 | 42009:M 11 Dec 2026 10:37:18.863 # Failed listening on port 11311 (TCP), aborting.
+10:37:18 system        | redis_queue.1 stopped (rc=1)
+10:37:18 system        | sending SIGTERM to redis_cache.1 (pid 41994)
+10:37:18 system        | sending SIGTERM to web.1 (pid 42004)
+10:37:18 system        | sending SIGTERM to socketio.1 (pid 42012)
+10:37:18 system        | sending SIGTERM to schedule.1 (pid 41996)
+10:37:18 system        | sending SIGTERM to worker.1 (pid 41997)
+10:37:18 redis_cache.1 | 41995:signal-handler (1796985438) Received SIGTERM scheduling shutdown...
+10:37:18 system        | schedule.1 stopped (rc=-15)
+10:37:18 system        | worker.1 stopped (rc=-15)
+10:37:18 system        | web.1 stopped (rc=-15)
+10:37:18 system        | socketio.1 stopped (rc=-15)
+10:37:18 redis_cache.1 | 41995:M 11 Dec 2026 10:37:18.937 # User requested shutdown...
+10:37:18 redis_cache.1 | 41995:M 11 Dec 2026 10:37:18.938 * Removing the pid file.
+10:37:18 redis_cache.1 | 41995:M 11 Dec 2026 10:37:18.938 # Redis is now ready to exit, bye bye...
+10:37:18 system        | redis_cache.1 stopped (rc=-15)

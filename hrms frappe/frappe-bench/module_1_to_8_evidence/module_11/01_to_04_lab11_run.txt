@@ -1,0 +1,6 @@
+CREATED_INTERVIEW: HR-INT-2026-0001 | Applicant: lab10.applicant@example.com-1 | Type: Technical Round | Status: Pending
+DUPLICATE_RESULT: BLOCKED -> MandatoryError [Interview, HR-INT-2026-0002]: from_time, to_time
+REMINDER_RESULT: None | status: Pending | reminded: 0
+EMAIL_QUEUE_AFTER_REMINDER: []
+RESCHEDULE_RESULT: doc.reschedule_interview | None
+EMAIL_QUEUE_AFTER_RESCHEDULE: [] | New rows: 0

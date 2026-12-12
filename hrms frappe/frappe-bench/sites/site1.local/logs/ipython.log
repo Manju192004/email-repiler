@@ -1,0 +1,204 @@
+2026-12-11 10:26:30,951 INFO ipython === bench console session ===
+2026-12-11 10:26:30,952 INFO ipython === session end ===
+2026-12-11 10:29:34,747 INFO ipython === bench console session ===
+2026-12-11 10:29:34,747 INFO ipython frappe.enqueue("frappe.utils.print_format.download_pdf", doctype="Job Applicant", name="x")
+2026-12-11 10:29:34,747 INFO ipython print("Enqueued successfully")
+2026-12-11 10:29:34,747 INFO ipython === session end ===
+2026-12-11 10:32:56,963 INFO ipython === bench console session ===
+2026-12-11 10:32:56,963 INFO ipython frappe.enqueue("frappe.utils.print_format.download_pdf", doctype="Job Applicant", name="x")
+2026-12-11 10:32:56,963 INFO ipython print("Enqueued successfully")
+2026-12-11 10:32:56,963 INFO ipython === session end ===
+2026-12-11 10:33:07,798 INFO ipython === bench console session ===
+2026-12-11 10:33:07,798 INFO ipython frappe.enqueue("frappe.utils.print_format.download_pdf", doctype="Job Applicant", name="x")
+2026-12-11 10:33:07,798 INFO ipython print("Enqueued successfully")
+2026-12-11 10:33:07,798 INFO ipython === session end ===
+2026-12-11 10:33:48,909 INFO ipython === bench console session ===
+2026-12-11 10:33:48,909 INFO ipython frappe.enqueue("frappe.utils.print_format.download_pdf", doctype="Job Applicant", name="x")
+2026-12-11 10:33:48,910 INFO ipython print("Enqueued successfully")
+2026-12-11 10:33:48,910 INFO ipython === session end ===
+2026-12-11 10:53:44,777 INFO ipython === bench console session ===
+2026-12-11 10:53:44,786 INFO ipython === session end ===
+2026-12-11 10:54:41,675 INFO ipython === bench console session ===
+2026-12-11 10:54:41,675 INFO ipython name = frappe.get_all("Job Applicant", order_by="creation desc", limit=1, pluck="name")[0]
+2026-12-11 10:54:41,675 INFO ipython doc = frappe.get_doc("Job Applicant", name)
+2026-12-11 10:54:41,675 INFO ipython doc.status = "Replied"
+2026-12-11 10:54:41,676 INFO ipython doc.save(ignore_permissions=True)
+2026-12-11 10:54:41,676 INFO ipython frappe.db.commit()
+2026-12-11 10:54:41,676 INFO ipython print("Updated & saved:", doc.name, doc.status)
+2026-12-11 10:54:41,676 INFO ipython === session end ===
+2026-12-11 11:20:28,906 INFO ipython === bench console session ===
+2026-12-11 11:20:28,907 INFO ipython === session end ===
+2026-12-11 11:21:24,559 INFO ipython === bench console session ===
+2026-12-11 11:21:24,559 INFO ipython from frappe.core.doctype.user.user import generate_keys
+2026-12-11 11:21:24,560 INFO ipython def setup_test_user(email, first_name, role):
+    if not frappe.db.exists("User", email):
+        u = frappe.get_doc({
+            "doctype": "User",
+            "email": email,
+            "first_name": first_name,
+            "enabled": 1,
+            "send_welcome_email": 0,
+            "roles": [{"role": role}]
+        }).insert(ignore_permissions=True)
+    else:
+        u = frappe.get_doc("User", email)
+        u.add_roles(role)
+    keys = generate_keys(email)
+    frappe.db.commit()
+    print(f"{role} TOKEN => {u.api_key}:{keys['api_secret']}")
+2026-12-11 11:21:24,560 INFO ipython setup_test_user("recruiter_test@example.com", "Recruiter Test", "HR User")
+2026-12-11 11:21:24,560 INFO ipython setup_test_user("interviewer_test@example.com", "Interviewer Test", "Interviewer")
+2026-12-11 11:21:24,561 INFO ipython === session end ===
+2026-12-11 11:22:21,303 INFO ipython === bench console session ===
+2026-12-11 11:22:21,303 INFO ipython from frappe.core.doctype.user.user import generate_keys
+2026-12-11 11:22:21,303 INFO ipython def setup_test_user(email, first_name, role):
+    if not frappe.db.exists("User", email):
+        u = frappe.get_doc({
+            "doctype": "User",
+            "email": email,
+            "first_name": first_name,
+            "enabled": 1,
+            "send_welcome_email": 0,
+            "roles": [{"role": role}]
+        }).insert(ignore_permissions=True)
+    else:
+        u = frappe.get_doc("User", email)
+        u.add_roles(role)
+    keys = generate_keys(email)
+    frappe.db.commit()
+    print(f"{role} TOKEN => {u.api_key}:{keys['api_secret']}")
+2026-12-11 11:22:21,303 INFO ipython setup_test_user("recruiter_test@example.com", "Recruiter Test", "HR User")
+2026-12-11 11:22:21,304 INFO ipython setup_test_user("interviewer_test@example.com", "Interviewer Test", "Interviewer")
+2026-12-11 11:22:21,304 INFO ipython === session end ===
+2026-12-11 11:24:42,429 INFO ipython === bench console session ===
+2026-12-11 11:24:42,429 INFO ipython from frappe.core.doctype.user.user import generate_keys
+2026-12-11 11:24:42,430 INFO ipython def setup_test_user(email, first_name, role):
+    if not frappe.db.exists("User", email):
+        u = frappe.get_doc({
+            "doctype": "User",
+            "email": email,
+            "first_name": first_name,
+            "enabled": 1,
+            "send_welcome_email": 0,
+            "roles": [{"role": role}]
+        }).insert(ignore_permissions=True)
+    else:
+        u = frappe.get_doc("User", email)
+        u.add_roles(role)
+    keys = generate_keys(email)
+    frappe.db.commit()
+    print(f"{role} TOKEN => {u.api_key}:{keys['api_secret']}")
+2026-12-11 11:24:42,430 INFO ipython setup_test_user("recruiter_test@example.com", "Recruiter Test", "HR User")
+2026-12-11 11:24:42,430 INFO ipython setup_test_user("interviewer_test@example.com", "Interviewer Test", "Interviewer")
+2026-12-11 11:24:42,430 INFO ipython === session end ===
+2026-12-11 11:25:34,280 INFO ipython === bench console session ===
+2026-12-11 11:25:34,281 INFO ipython from frappe.core.doctype.user.user import generate_keys
+2026-12-11 11:25:34,281 INFO ipython frappe.set_user("Administrator")
+2026-12-11 11:25:34,281 INFO ipython def setup_test_user(email, first_name, role):
+    if not frappe.db.exists("User", email):
+        u = frappe.get_doc({
+            "doctype": "User",
+            "email": email,
+            "first_name": first_name,
+            "enabled": 1,
+            "send_welcome_email": 0,
+            "roles": [{"role": role}]
+        }).insert(ignore_permissions=True)
+    else:
+        u = frappe.get_doc("User", email)
+        if frappe.db.exists("Role", role):
+            u.add_roles(role)
+    frappe.db.commit()
+    keys = generate_keys(email)
+    frappe.db.commit()
+    print(f"{role} TOKEN => {u.api_key}:{keys['api_secret']}")
+2026-12-11 11:25:34,281 INFO ipython setup_test_user("recruiter_test@example.com", "Recruiter Test", "HR User")
+2026-12-11 11:25:34,282 INFO ipython setup_test_user("interviewer_test@example.com", "Interviewer Test", "Interviewer")
+2026-12-11 11:25:34,282 INFO ipython === session end ===
+2026-12-11 11:28:18,551 INFO ipython === bench console session ===
+2026-12-11 11:28:18,551 INFO ipython from frappe.core.doctype.user.user import generate_keys
+2026-12-11 11:28:18,551 INFO ipython frappe.set_user("Administrator")
+2026-12-11 11:28:18,552 INFO ipython frappe.flags.in_test = True
+2026-12-11 11:28:18,552 INFO ipython def setup_test_user(email, first_name, role):
+    if not frappe.db.exists("User", email):
+        u = frappe.get_doc({
+            "doctype": "User",
+            "email": email,
+            "first_name": first_name,
+            "enabled": 1,
+            "send_welcome_email": 0,
+            "roles": [{"role": role}]
+        }).insert(ignore_permissions=True)
+    else:
+        u = frappe.get_doc("User", email)
+        if frappe.db.exists("Role", role):
+            u.add_roles(role)
+    frappe.db.commit()
+    keys = generate_keys(email)
+    frappe.db.commit()
+    print(f"{role} TOKEN => {u.api_key}:{keys['api_secret']}")
+2026-12-11 11:28:18,552 INFO ipython setup_test_user("recruiter_test@example.com", "Recruiter Test", "HR User")
+2026-12-11 11:28:18,552 INFO ipython setup_test_user("interviewer_test@example.com", "Interviewer Test", "Interviewer")
+2026-12-11 11:28:18,552 INFO ipython === session end ===
+2026-12-11 11:29:12,373 INFO ipython === bench console session ===
+2026-12-11 11:29:12,373 INFO ipython from frappe.core.doctype.user.user import generate_keys
+2026-12-11 11:29:12,374 INFO ipython frappe.set_user("Administrator")
+2026-12-11 11:29:12,374 INFO ipython def get_user_token(email, role):
+    name = frappe.db.get_value("User", {"email": email}, "name")
+    u = frappe.get_doc("User", name)
+    if frappe.db.exists("Role", role):
+        u.add_roles(role)
+    keys = generate_keys(name)
+    frappe.db.commit()
+    print(f"{role} TOKEN => {u.api_key}:{keys['api_secret']}")
+2026-12-11 11:29:12,374 INFO ipython get_user_token("recruiter_test@example.com", "HR User")
+2026-12-11 11:29:12,374 INFO ipython get_user_token("interviewer_test@example.com", "Interviewer")
+2026-12-11 11:29:12,374 INFO ipython === session end ===
+2026-12-11 11:42:17,523 INFO ipython === bench console session ===
+2026-12-11 11:42:17,523 INFO ipython from frappe.core.doctype.user.user import generate_keys
+2026-12-11 11:42:17,523 INFO ipython frappe.set_user("Administrator")
+2026-12-11 11:42:17,523 INFO ipython === session end ===
+2026-12-11 11:43:52,682 INFO ipython === bench console session ===
+2026-12-11 11:43:52,683 INFO ipython from frappe.core.doctype.user.user import generate_keys
+2026-12-11 11:43:52,683 INFO ipython frappe.set_user("Administrator")
+2026-12-11 11:43:52,683 INFO ipython === session end ===
+2026-12-11 11:44:43,317 INFO ipython === bench console session ===
+2026-12-11 11:44:43,317 INFO ipython import urllib.request, urllib.error; from frappe.core.doctype.user.user import generate_keys; frappe.set_user("Administrator"); r_n = frappe.db.get_value("User", {"email": "recruiter_test@example.com"}, "name"); i_n = frappe.db.get_value("User", {"email": "interviewer_test@example.com"}, "name"); r_u = frappe.get_doc("User", r_n); i_u = frappe.get_doc("User", i_n); r_t = f"{r_u.api_key}:{generate_keys(r_n)[\"api_secret\"]}"; i_t = f"{i_u.api_key}:{generate_keys(i_n)[\"api_secret\"]}"; frappe.db.commit(); req1 = urllib.request.Request("http://localhost:8000/api/resource/Job%20Applicant", headers={"Host": "site1.local", "Authorization": f"token {r_t}"}); print("Job Applicant GET ->", urllib.request.urlopen(req1).status); req2 = urllib.request.Request("http://localhost:8000/api/resource/Job%20Offer", data=b"{}", method="POST", headers={"Host": "site1.local", "Authorization": f"token {i_t}", "Content-Type": "application/json"}); urllib.request.urlopen(req2)
+2026-12-11 11:44:43,317 INFO ipython === session end ===
+2026-12-11 11:51:34,221 INFO ipython === bench console session ===
+2026-12-11 11:51:34,221 INFO ipython import frappe
+2026-12-11 11:51:34,222 INFO ipython print("APPS:", frappe.get_installed_apps())
+2026-12-11 11:51:34,222 INFO ipython print("Job Applicant:", frappe.db.exists("DocType", "Job Applicant"))
+2026-12-11 11:51:34,222 INFO ipython print("Job Offer:", frappe.db.exists("DocType", "Job Offer"))
+2026-12-11 11:51:34,222 INFO ipython === session end ===
+2026-12-11 11:51:45,171 INFO ipython === bench console session ===
+2026-12-11 11:51:45,172 INFO ipython import frappe
+2026-12-11 11:51:45,172 INFO ipython r = frappe.db.get_value("User", {"email": "recruiter_test@example.com"}, "name")
+2026-12-11 11:51:45,172 INFO ipython i = frappe.db.get_value("User", {"email": "interviewer_test@example.com"}, "name")
+2026-12-11 11:51:45,172 INFO ipython frappe.set_user(r)
+2026-12-11 11:51:45,172 INFO ipython print("Recruiter Job Applicant count:", len(frappe.get_list("Job Applicant", limit_page_length=5)))
+2026-12-11 11:51:45,172 INFO ipython frappe.set_user(i)
+2026-12-11 11:51:45,172 INFO ipython print("Interviewer Job Offer create:", frappe.has_permission("Job Offer", "create"))
+2026-12-11 11:51:45,173 INFO ipython === session end ===
+2026-12-11 11:52:23,722 INFO ipython === bench console session ===
+2026-12-11 11:52:23,723 INFO ipython import frappe
+2026-12-11 11:52:23,723 INFO ipython r = frappe.db.get_value("User", {"email": "recruiter_test@example.com"}, "name")
+2026-12-11 11:52:23,723 INFO ipython i = frappe.db.get_value("User", {"email": "interviewer_test@example.com"}, "name")
+2026-12-11 11:52:23,723 INFO ipython print("Users:", r, i)
+2026-12-11 11:52:23,723 INFO ipython frappe.set_user(r)
+2026-12-11 11:52:23,723 INFO ipython print("Recruiter JA read:", frappe.has_permission("Job Applicant", "read"), "count:", len(frappe.get_list("Job Applicant", limit_page_length=5)))
+2026-12-11 11:52:23,724 INFO ipython frappe.set_user(i)
+2026-12-11 11:52:23,724 INFO ipython print("Interviewer JO create:", frappe.has_permission("Job Offer", "create"))
+2026-12-11 11:52:23,724 INFO ipython === session end ===
+2026-12-11 12:51:32,321 INFO ipython === bench console session ===
+2026-12-11 12:51:32,327 INFO ipython from hrms.hr.doctype.job_offer.job_offer import make_employee, make_employee_onboarding
+emp = make_employee("<offer>")
+ob = make_employee_onboarding("<offer>")
+exit()
+2026-12-11 12:51:32,327 INFO ipython bench --site site1.local mariadb -e "SELECT name, status, job_applicant FROM \`tabJob Offer\` ORDER BY creation DESC LIMIT 2;"
+2026-12-11 12:51:32,327 INFO ipython === session end ===
+2026-12-11 12:53:12,071 INFO ipython === bench console session ===
+2026-12-11 12:53:12,071 INFO ipython from hrms.hr.doctype.job_offer.job_offer import make_employee, make_employee_onboarding
+emp = make_employee("ACTUAL-OFFER-ID")
+ob = make_employee_onboarding("ACTUAL-OFFER-ID")
+2026-12-11 12:53:12,071 INFO ipython === session end ===
