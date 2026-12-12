@@ -1,0 +1,16 @@
+2026-12-11 06:47:10,764 Worker 14803d0989dc44579c2b2ecd9548cfc1: started with PID 87158, version 2.6.1
+2026-12-11 06:47:10,772 Worker 14803d0989dc44579c2b2ecd9548cfc1: subscribing to channel rq:pubsub:14803d0989dc44579c2b2ecd9548cfc1
+2026-12-11 06:47:10,828 *** Listening on workspaces-email-repiler:short, workspaces-email-repiler:default, workspaces-email-repiler:long...
+2026-12-11 06:47:10,858 Worker 14803d0989dc44579c2b2ecd9548cfc1: cleaning registries for queue: workspaces-email-repiler:short
+2026-12-11 06:47:10,905 Worker 14803d0989dc44579c2b2ecd9548cfc1: cleaning registries for queue: workspaces-email-repiler:default
+2026-12-11 06:47:10,916 Worker 14803d0989dc44579c2b2ecd9548cfc1: cleaning registries for queue: workspaces-email-repiler:long
+2026-12-11 06:48:31,195 Worker 14803d0989dc44579c2b2ecd9548cfc1 [PID 87158]: warm shut down requested
+2026-12-11 06:48:31,213 Worker 14803d0989dc44579c2b2ecd9548cfc1: unsubscribing from channel rq:pubsub:14803d0989dc44579c2b2ecd9548cfc1
+2026-12-11 06:51:04,556 Worker de4173d251a9424a814831f6a9ff14c5: started with PID 89616, version 2.6.1
+2026-12-11 06:51:04,558 Worker de4173d251a9424a814831f6a9ff14c5: subscribing to channel rq:pubsub:de4173d251a9424a814831f6a9ff14c5
+2026-12-11 06:51:04,626 *** Listening on workspaces-email-repiler:short, workspaces-email-repiler:default, workspaces-email-repiler:long...
+2026-12-11 06:51:04,652 Worker de4173d251a9424a814831f6a9ff14c5: cleaning registries for queue: workspaces-email-repiler:short
+2026-12-11 06:51:04,704 Worker de4173d251a9424a814831f6a9ff14c5: cleaning registries for queue: workspaces-email-repiler:default
+2026-12-11 06:51:04,730 Worker de4173d251a9424a814831f6a9ff14c5: cleaning registries for queue: workspaces-email-repiler:long
+2026-12-11 07:01:34,487 Worker de4173d251a9424a814831f6a9ff14c5 [PID 89616]: warm shut down requested
+2026-12-11 07:01:34,489 Worker de4173d251a9424a814831f6a9ff14c5: unsubscribing from channel rq:pubsub:de4173d251a9424a814831f6a9ff14c5

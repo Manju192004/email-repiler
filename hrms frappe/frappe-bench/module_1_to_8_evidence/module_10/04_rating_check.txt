@@ -1,0 +1,1 @@
+Field: applicant_rating | Set: 0.8 | Stored: 0.8

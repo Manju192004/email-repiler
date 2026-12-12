@@ -1,0 +1,4 @@
+Job Applicant DocType exists: Job Applicant
+Job Offer DocType exists: Job Offer
+Recruiter JA read: True
+Interviewer JO create: False

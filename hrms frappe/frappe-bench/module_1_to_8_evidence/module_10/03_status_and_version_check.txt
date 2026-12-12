@@ -1,0 +1,2 @@
+Applicant: lab10.applicant@example.com-1 | Status changed: Open -> Shortlisted
+Versions count: 0
